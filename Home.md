@@ -4,9 +4,8 @@ It covers the web front-end languages HTML5, CSS3, and JAVASCRIPT.
 ***
 # **HTML5**
 ## 1. HTML document structure
-html의 기본 구조
-
-[예제](01hello.html)
+### [예제](01hello.html)
+html문서의 기본구조
 ## 2. Letter tag
 3. Format tag
 4. Link tag
