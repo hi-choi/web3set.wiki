@@ -36,6 +36,6 @@ Document
 ---------------------------
 Code
 ----
-html : 01hello.html
+html : [01hello.html](https://github.com/hi-choi/web3set/blob/master/01hello.html)
 
 [이전문서](https://github.com/hi-choi/web3set/wiki)
