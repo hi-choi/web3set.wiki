@@ -5,9 +5,8 @@ It covers the web front-end languages HTML5, CSS3, and JAVASCRIPT.
 # **HTML5**
 ## 1. HTML document structure
 Basic structure of html document <br>
-Please refer to the [link](01helloDocument) for details.
+* Please refer to the [link](01helloDocument) for details.
 * Example File : [01hello.html](https://github.com/hi-choi/web3set/blob/master/01hello.html)
-
 
 
 ## 2. Letter tag
@@ -15,8 +14,9 @@ Please refer to the [link](01helloDocument) for details.
 **Paragraph tag** : p, span, pre <br>
 **Line break tag** : br <br>
 **Horizon tag** : hr <br>
+* Please refer to the [link](02letterDocument) for details.
+* Example File : [01hello.html](https://github.com/hi-choi/web3set/blob/master/02%EA%B8%80%EC%9E%90%ED%83%9C%EA%B7%B8.html)
 
-* Example File : [02글자태그.html](02letter.html)
 ## 3. Format tag
 ## 4. Link tag
 ## 5. List tag
