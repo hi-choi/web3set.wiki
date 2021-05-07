@@ -18,13 +18,13 @@ Basic structure of html document <br>
 * Example File : [02글자태그.html](https://github.com/hi-choi/web3set/blob/master/02%EA%B8%80%EC%9E%90%ED%83%9C%EA%B7%B8.html)
 
 ## 3. Format tag
-**강조효과** : b, string, em, i
-**하이라이팅** : mark
-**취소선** : del
-**텍스트채우기** : ins
-**위첨자, 아래첨자** : sub, sup
-**고급수식** : latex
-**인용구** : q, blockquote
+**Emphasis, oblique** : b, string, em, i<br>
+**Highlighting** : mark <br>
+**취소선** : del <br>
+**텍스트채우기** : ins <br>
+**위첨자, 아래첨자** : sub, sup <br>
+**고급수식** : latex <br>
+**인용구** : q, blockquote <br>
 * Please refer to the [link](03서식태그Document) for details.
 * Example File : [03서식태그.html](https://github.com/hi-choi/web3set/blob/master/03%EC%84%9C%EC%8B%9D%ED%83%9C%EA%B7%B8.html)
 
