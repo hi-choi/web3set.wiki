@@ -1,10 +1,9 @@
 
 HTML DOCUMENT STRUCTURE
 =======================
+Document
+---
 
-설명
-===
-----
 * 현재 문서가 HTML문서임을 알려줌
 <pre>
 <code> &#60!Doctype html&#62 </code> 
@@ -35,7 +34,7 @@ HTML DOCUMENT STRUCTURE
 </code></pre>
 
 ---------------------------
-코드
-=====
+Code
+----
 html : 01hello.html
 
