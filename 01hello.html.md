@@ -1,9 +1,15 @@
 
-<hr>
+HTML DOCUMENT STRUCTURE
+=======================
+
+설명
+===
+----
 * 현재 문서가 HTML문서임을 알려줌
 <pre>
 <code> &#60!Doctype html&#62 </code> 
 </pre>
+
 * HTML 문서가 무슨 언어로 작성되었는지를 알려줌
 <pre>
 <code> &#60html lang = "ko"&#62</code>
@@ -28,5 +34,8 @@
  &#60/body&#62
 </code></pre>
 
-<hr>
-html파일 : 01hello.html
+---------------------------
+코드
+=====
+html : 01hello.html
+
