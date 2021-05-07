@@ -38,3 +38,4 @@ Code
 ----
 html : 01hello.html
 
+[이전문서](github.com/hi-choi/web3set/wiki)
