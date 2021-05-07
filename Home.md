@@ -6,7 +6,7 @@ It covers the web front-end languages HTML5, CSS3, and JAVASCRIPT.
 ## 1. HTML document structure
 Basic structure of html document <br>
 Please refer to the link below for details.
-* Example File : [link](01hello.html)
+* Example File : [link](01helloDocument)
 
 [01html.html](01hello.html)
 
