@@ -22,29 +22,40 @@ Document
   * p와 span은 줄바꿈과 공백문자가 반영되지 않음
   * pre는 줄바꿈과 공백문자가 반영됨
 <pre>
-<code> &#60p&#62
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer tempus erat at lectus bibendum, nec pellentesque ligula egestas. Sed fermentum orci orci, sit amet sollicitudin quam lobortis elementum. Maecenas efficitur tristique turpis, ut iaculis lacus scelerisque ut. Cras ornare blandit facilisis. Suspendisse in sapien id lacus luctus hendrerit. In venenatis venenatis finibus. Etiam sit amet neque non ex tempor euismod in et orci.
-</p> 
+<code>&#60p&#62
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer tempus erat at lectus bibendum, nec pellentesque ligula egestas.Sed fermentum orci orci, sit amet sollicitudin quam lobortis elementum. Maecenas efficitur tristique turpis, ut iaculis lacus scelerisque ut. 
+&#60/p&#62
+&#60span&#62
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer tempus erat at lectus bibendum, nec pellentesque ligula egestas.Sed fermentum orci orci, sit amet sollicitudin quam lobortis elementum. Maecenas efficitur tristique turpis, ut iaculis lacus scelerisque ut. 
+&#60/span&#62
+&#60pre&#62
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer tempus erat at lectus bibendum, nec pellentesque ligula egestas.
+Sed fermentum orci orci, sit amet sollicitudin quam lobortis elementum. Maecenas efficitur tristique turpis, ut iaculis lacus scelerisque ut. 
+&#60/pre&#62
 </code>
 </pre>
 
 * Link Break Tag
-  * 실제 화면에 출력 X 
-  * 페이지의 제목, 스타일, 인코딩 방식 등을 설정
+  * br : 줄바꿈
+  * &nbsp : 공백문자 삽입
 <pre>
-<code> &#60head&#62
-   &#60meta charset="인코딩 방식"&#62
-   &#60title&#62제목지정&#60/title&#62
-   &#60style&#62스타일지정&#60/style&#62
- &#60/head&#62
+<code>&#60p&#62
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer tempus erat at lectus bibendum, nec pellentesque ligula egestas.&#60br&#62
+Sed fermentum orci orci, sit amet sollicitudin quam lobortis elementum. Maecenas efficitur tristique turpis, ut iaculis lacus scelerisque ut. 
+&#60/p&#62
+
+&#60p&#62
+&#38;nbsp;&#38;nbsp;Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer tempus erat at lectus bibendum, nec pellentesque ligula egestas.&#60br&#62
+Sed fermentum orci orci, sit amet sollicitudin quam lobortis elementum. Maecenas efficitur tristique turpis, ut iaculis lacus scelerisque ut. 
+&#60/p&#62
 </code></pre>
 * Horizon Tag
-  * 실제 화면에 출력 O
+  * hr
+  * 수평선의 길이는 width, 두께는 size, 색상은 color, 그림자 제거는 noshade 속성을 통해 설정 가능
 <pre>
-<code> &#60body&#62
-   &#60h1&#62Hello, World!!&#60/h1&#62
-   &#60p&#62abc&#60/p&#62
- &#60/body&#62
+<code>&#60hr noshade = "noshade"&#62
+&#60hr width = "70%"&#62
+&#60hr size="3" noshade="noshade" color = "red"&#62
 </code></pre>
 
 ---------------------------
