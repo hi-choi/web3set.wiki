@@ -16,6 +16,7 @@ Document
 &#60h5&#62 Title5 &#60h5&#62
 &#60h6&#62 Title6 &#60h6&#62 </code> 
 </pre>
+![title tag](https://github.com/hi-choi/web3set/blob/master/wikiImg/img1_02%EA%B8%80%EC%9E%90%ED%83%9C%EA%B7%B8.PNG)
 
 * Paragraph Tag
   * p(paragraph), span, pre
@@ -35,6 +36,7 @@ Sed fermentum orci orci, sit amet sollicitudin quam lobortis elementum. Maecenas
 </code>
 </pre>
 
+![paragraphy tag](https://github.com/hi-choi/web3set/blob/master/wikiImg/img2_02%EA%B8%80%EC%9E%90%ED%83%9C%EA%B7%B8.PNG)
 * Link Break Tag
   * br : line break
   * &nbsp : insert space characters
@@ -49,6 +51,8 @@ Sed fermentum orci orci, sit amet sollicitudin quam lobortis elementum. Maecenas
 Sed fermentum orci orci, sit amet sollicitudin quam lobortis elementum. Maecenas efficitur tristique turpis, ut iaculis lacus scelerisque ut. 
 &#60/p&#62
 </code></pre>
+
+![linkBreak tag](https://github.com/hi-choi/web3set/blob/master/wikiImg/img3_02%EA%B8%80%EC%9E%90%ED%83%9C%EA%B7%B8.PNG)
 * Horizon Tag
   * hr
   * You can set horizon line design through various properties.
@@ -59,12 +63,12 @@ Sed fermentum orci orci, sit amet sollicitudin quam lobortis elementum. Maecenas
 &#60hr width = "70%"&#62
 &#60hr size="3" noshade="noshade" color = "red"&#62
 </code></pre>
-
+![horizon tag](https://github.com/hi-choi/web3set/blob/master/wikiImg/img4_02%EA%B8%80%EC%9E%90%ED%83%9C%EA%B7%B8.PNG)
 ---------------------------
 Code
 ----
 html : [02글자태그.html](https://github.com/hi-choi/web3set/blob/master/02%EA%B8%80%EC%9E%90%ED%83%9C%EA%B7%B8.html)
-
+html : [02글자태그V2.html](https://github.com/hi-choi/web3set/blob/master/02%EA%B8%80%EC%9E%90%ED%83%9C%EA%B7%B8V2.html)
 Note
 ----
 The contents of the Paragraph Tag use the contents of the lorem ipsum of the lipsum.com site. 
