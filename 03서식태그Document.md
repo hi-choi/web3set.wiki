@@ -12,7 +12,7 @@ Document
 &#60p&#62 If you can't avoid it, &#60b&#62enjoy&#60/b&#62 it.&#60/p&#62
 &#60p&#62 If you can't avoid it, &#60strong&#62enjoy&#60/strong&#62 it.&#60/p&#62 </code> 
 </pre>
-![title tag](https://github.com/hi-choi/web3set/blob/master/wikiImg/img1_02%EA%B8%80%EC%9E%90%ED%83%9C%EA%B7%B8.PNG)
+![format tag](https://github.com/hi-choi/web3set/blob/master/wikiImg/img1_03%EC%84%9C%EC%8B%9D%ED%83%9C%EA%B7%B8.PNG)
 
 * Oblique
   * em, i
@@ -22,7 +22,7 @@ Document
 &#60p&#62 If you can't avoid it, &#60em&#62enjoy&#60/em&#62 it.&#60/p&#62
 &#60p&#62 If you can't avoid it, &#60i&#62enjoy&#60/i&#62 it.&#60/p&#62 </code> 
 </pre>
-
+![format tag](https://github.com/hi-choi/web3set/blob/master/wikiImg/img2_03%EC%84%9C%EC%8B%9D%ED%83%9C%EA%B7%B8.PNG)
 
 * Highlighting
   * mark
@@ -31,6 +31,7 @@ Document
 &#60hr/&#62
 &#60p&#62 If you can't avoid it, &#60mark&#62enjoy&#60/mark&#62 it.&#60/p&#62</code> 
 </pre>
+![format tag](https://github.com/hi-choi/web3set/blob/master/wikiImg/img3_03%EC%84%9C%EC%8B%9D%ED%83%9C%EA%B7%B8.PNG)
 
 * Strikethrough
   * del
@@ -39,6 +40,7 @@ Document
 &#60hr/&#62
 &#60p&#62 If you can't avoid it, &#60del&#62enjoy&#60/del&#62 it.&#60/p&#62</code> 
 </pre>
+![format tag](https://github.com/hi-choi/web3set/blob/master/wikiImg/img4_03%EC%84%9C%EC%8B%9D%ED%83%9C%EA%B7%B8.PNG)
 
 * Added text
   * ins
@@ -47,6 +49,7 @@ Document
 &#60hr/&#62
 &#60p&#62 If you can't avoid it, &#60ins&#62enjoy&#60/ins&#62 it.&#60/p&#62</code> 
 </pre>
+![format tag](https://github.com/hi-choi/web3set/blob/master/wikiImg/img5_03%EC%84%9C%EC%8B%9D%ED%83%9C%EA%B7%B8.PNG)
 
 * Superscript, Subscript
   * sup, sub
@@ -57,6 +60,7 @@ Document
 &#60p&#62Permutation : &#60sub&#62 n &#60/sub&#62 P &#60sub&#62 r &#60/sub&#62 &#60/p&#62
 &#60p&#62Combination : &#60sub&#62 n &#60/sub&#62 C &#60sub&#62 r &#60/sub&#62 &#60/p&#62</code> 
 </pre>
+![format tag](https://github.com/hi-choi/web3set/blob/master/wikiImg/img6_03%EC%84%9C%EC%8B%9D%ED%83%9C%EA%B7%B8.PNG)
 
 * Advanced Formula
   * latex
@@ -67,6 +71,7 @@ Document
 &#60p&#62&#60img src="http://latex.codecogs.com/png.latex?x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}/"&#62&#60/p&#62
 &#60p&#62&#60img src="http://latex.codecogs.com/png.latex?_{n}\mathrm{\Pi}_{r}/"&#62&#60/p&#62</code> 
 </pre>
+![format tag](https://github.com/hi-choi/web3set/blob/master/wikiImg/img7_03%EC%84%9C%EC%8B%9D%ED%83%9C%EA%B7%B8.PNG)
 
 * Quote
   * q, blockquote
@@ -83,12 +88,12 @@ Document
     Ut molestie tempor risus et finibus.
   &#60/div&#62</code> 
 </pre>
-
+![format tag](https://github.com/hi-choi/web3set/blob/master/wikiImg/img8_03%EC%84%9C%EC%8B%9D%ED%83%9C%EA%B7%B8.PNG)
 ---------------------------
 Code
 ----
 
-html : [03서식태그V2.html](https://github.com/hi-choi/web3set/blob/master/02%EA%B8%80%EC%9E%90%ED%83%9C%EA%B7%B8V2.html)
+html : [03서식태그V2.html](https://github.com/hi-choi/web3set/blob/master/03%EC%84%9C%EC%8B%9D%ED%83%9C%EA%B7%B8V2.html)
 
 Note
 ----
