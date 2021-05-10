@@ -7,20 +7,20 @@ Document
 * Title Tag 
   * h(heading, 1~6)
   * h1, h2, h3, h4, h5, h6
-  * 숫자가 높을수록 글자의 크기가 큼
+  * The lower the number, the larger the font size.
 <pre>
-<code>&#60h1&#62 제목1 &#60h1&#62
-&#60h2&#62 제목2 &#60h2&#62
-&#60h3&#62 제목3 &#60h3&#62
-&#60h4&#62 제목4 &#60h4&#62
-&#60h5&#62 제목5 &#60h5&#62
-&#60h6&#62 제목6 &#60h6&#62 </code> 
+<code>&#60h1&#62 Title1 &#60h1&#62
+&#60h2&#62 Title2 &#60h2&#62
+&#60h3&#62 Title3 &#60h3&#62
+&#60h4&#62 Title4 &#60h4&#62
+&#60h5&#62 Title5 &#60h5&#62
+&#60h6&#62 Title6 &#60h6&#62 </code> 
 </pre>
 
 * Paragraph Tag
   * p(paragraph), span, pre
-  * p와 span은 줄바꿈과 공백문자가 반영되지 않음
-  * pre는 줄바꿈과 공백문자가 반영됨
+  * Line breaks and space characters are not reflected in p and span.
+  * pre reflects line breaks and space characters
 <pre>
 <code>&#60p&#62
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer tempus erat at lectus bibendum, nec pellentesque ligula egestas.Sed fermentum orci orci, sit amet sollicitudin quam lobortis elementum. Maecenas efficitur tristique turpis, ut iaculis lacus scelerisque ut. 
@@ -36,8 +36,8 @@ Sed fermentum orci orci, sit amet sollicitudin quam lobortis elementum. Maecenas
 </pre>
 
 * Link Break Tag
-  * br : 줄바꿈
-  * &nbsp : 공백문자 삽입
+  * br : line break
+  * &nbsp : insert space characters
 <pre>
 <code>&#60p&#62
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer tempus erat at lectus bibendum, nec pellentesque ligula egestas.&#60br&#62
@@ -51,7 +51,9 @@ Sed fermentum orci orci, sit amet sollicitudin quam lobortis elementum. Maecenas
 </code></pre>
 * Horizon Tag
   * hr
-  * 수평선의 길이는 width, 두께는 size, 색상은 color, 그림자 제거는 noshade 속성을 통해 설정 가능
+  * You can set horizon line design through various properties.
+  * line : width, Weight : size, Color : color, Remove shadow : noshade
+  * Length : width, Thickness : size, Color : color, Shadow Removal : noshade
 <pre>
 <code>&#60hr noshade = "noshade"&#62
 &#60hr width = "70%"&#62
@@ -65,6 +67,6 @@ html : [02글자태그.html](https://github.com/hi-choi/web3set/blob/master/02%E
 
 Note
 ----
-Paragraph Tag의 내용은 lipsum.com 사이트의 lorem ipsum의 내용을 사용함. 
+The contents of the Paragraph Tag use the contents of the lorem ipsum of the lipsum.com site. 
 
-[이전문서](https://github.com/hi-choi/web3set/wiki)
+[Previous Document](https://github.com/hi-choi/web3set/wiki)
