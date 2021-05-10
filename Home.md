@@ -18,10 +18,11 @@ Basic structure of html document <br>
 * Example File : [02글자태그V2.html](https://github.com/hi-choi/web3set/blob/master/02%EA%B8%80%EC%9E%90%ED%83%9C%EA%B7%B8V2.html)
 
 ## 3. Format tag
-**Emphasis, oblique** : b, string, em, i<br>
+**Emphasis** : b, strong<br>
+**oblique** : em, i
 **Highlighting** : mark <br>
 **Strikethrough** : del <br>
-**Text Bacground Color** : ins <br>
+**Text Background Color** : ins <br>
 **Superscript, Subscript** : sub, sup <br>
 **Advanced Formula** : latex <br>
 **Quote** : q, blockquote <br>
