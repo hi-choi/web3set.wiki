@@ -19,7 +19,7 @@ Basic structure of html document <br>
 
 ## 3. Format tag
 **Emphasis** : b, strong<br>
-**oblique** : em, i
+**oblique** : em, i <br>
 **Highlighting** : mark <br>
 **Strikethrough** : del <br>
 **Text Background Color** : ins <br>
