@@ -24,7 +24,7 @@ Document
    &#60style&#62Set Style&#60/style&#62
  &#60/head&#62
 </code></pre>
-![Set title](https://github.com/hi-choi/web3set/blob/master/WikiImg/img1_01helloDocument.PNG)
+![Set title](https://github.com/hi-choi/web3set/blob/master/wikiImg/img1_01helloDocument.PNG)
 * HTML body Area<br>
   * It is actually displayed on the screen.
 <pre>
@@ -33,7 +33,7 @@ Document
    &#60p&#62abc&#60/p&#62
  &#60/body&#62
 </code></pre>
-![result](https://github.com/hi-choi/web3set/blob/master/WikiImg/img2_01helloDocument.PNG)
+![result](https://github.com/hi-choi/web3set/blob/master/wikiImg/img2_01helloDocument.PNG)
 ---------------------------
 Code
 ----
