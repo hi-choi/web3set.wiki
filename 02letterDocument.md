@@ -67,9 +67,6 @@ Sed fermentum orci orci, sit amet sollicitudin quam lobortis elementum. Maecenas
 ---------------------------
 Code
 ----
-
-html : [02글자태그.html](https://github.com/hi-choi/web3set/blob/master/02%EA%B8%80%EC%9E%90%ED%83%9C%EA%B7%B8.html)
-
 html : [02글자태그V2.html](https://github.com/hi-choi/web3set/blob/master/02%EA%B8%80%EC%9E%90%ED%83%9C%EA%B7%B8V2.html)
 
 Note
