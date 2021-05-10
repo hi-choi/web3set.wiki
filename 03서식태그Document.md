@@ -73,15 +73,15 @@ Document
 <pre>
 <code>&#60h2&#62 Quote : q(quotation), blockquote &#60/h2&#62
 &#60hr/&#62
-        &#60div&#62
-            Curabitur vulputate est vitae ante volutpat tristique sed ut velit. 
-            &#60q&#62Maecenas feugiat leo a arcu laoreet, et pretium dolor tempor.&#60/q&#62
-            Donec ornare neque non leo volutpat, blandit volutpat ex dapibus. 
-            In placerat pulvinar scelerisque.
-            Ut eget ante imperdiet, lacinia sapien id, sollicitudin ipsum. 
-            &#60blockquote&#62dNam sodales tortor a volutpat auctor. &#60/blockquote&#62
-            Ut molestie tempor risus et finibus.
-        &#60/div&#62</code> 
+  &#60div&#62
+    Curabitur vulputate est vitae ante volutpat tristique sed ut velit. 
+    &#60q&#62Maecenas feugiat leo a arcu laoreet, et pretium dolor tempor.&#60/q&#62
+    Donec ornare neque non leo volutpat, blandit volutpat ex dapibus. 
+    In placerat pulvinar scelerisque.
+    Ut eget ante imperdiet, lacinia sapien id, sollicitudin ipsum. 
+    &#60blockquote&#62dNam sodales tortor a volutpat auctor. &#60/blockquote&#62
+    Ut molestie tempor risus et finibus.
+  &#60/div&#62</code> 
 </pre>
 
 ---------------------------
