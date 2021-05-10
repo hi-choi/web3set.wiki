@@ -20,11 +20,11 @@ Basic structure of html document <br>
 ## 3. Format tag
 **Emphasis, oblique** : b, string, em, i<br>
 **Highlighting** : mark <br>
-**취소선** : del <br>
-**텍스트채우기** : ins <br>
-**위첨자, 아래첨자** : sub, sup <br>
-**고급수식** : latex <br>
-**인용구** : q, blockquote <br>
+**Strikethrough** : del <br>
+**Text Bacground Color** : ins <br>
+**Superscript, Subscript** : sub, sup <br>
+**Advanced Formula** : latex <br>
+**Quote** : q, blockquote <br>
 * Please refer to the [link](03서식태그Document) for details.
 * Example File : [03서식태그.html](https://github.com/hi-choi/web3set/blob/master/03%EC%84%9C%EC%8B%9D%ED%83%9C%EA%B7%B8.html)
 
@@ -49,3 +49,16 @@ Basic structure of html document <br>
 
 ***
 # JAVASCRIPT
+
+
+***
+# BootStrap 
+
+
+***
+# Example
+1. layout 1 (float 활용)
+2. layout 1 (grid 활용)
+3. layout 2 (float 활용)
+4. layout 2 (grid 활용)
+5. bootstrap 적용
