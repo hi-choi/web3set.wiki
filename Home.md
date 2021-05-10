@@ -15,7 +15,7 @@ Basic structure of html document <br>
 **Line break tag** : br <br>
 **Horizon tag** : hr <br>
 * Please refer to the [link](02letterDocument) for details.
-* Example File : [02글자태그.html](https://github.com/hi-choi/web3set/blob/master/02%EA%B8%80%EC%9E%90%ED%83%9C%EA%B7%B8.html)
+* Example File : [02글자태그V2.html](https://github.com/hi-choi/web3set/blob/master/02%EA%B8%80%EC%9E%90%ED%83%9C%EA%B7%B8V2.html)
 
 ## 3. Format tag
 **Emphasis, oblique** : b, string, em, i<br>
