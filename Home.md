@@ -30,7 +30,17 @@ Basic structure of html document <br>
 * Example File : [03서식태그V2.html](https://github.com/hi-choi/web3set/blob/master/03%EC%84%9C%EC%8B%9D%ED%83%9C%EA%B7%B8V2.html)
 
 ## 4. Link tag
+**a(anchor)** : Tags to create links <br>
+**Hypertext** : Text that allows readers to have immediate access from one document to another through references (hyperlinks).
+* Please refer to the [link](04링크태그Document) for details.
+* Example File : [04링크태그V2.html](https://github.com/hi-choi/web3set/blob/master/02%EA%B8%80%EC%9E%90%ED%83%9C%EA%B7%B8V2.html)
+
 ## 5. List tag
+**Unordered list** : ul, li <br>
+**Ordered list** : ol, li
+* Please refer to the [link](05목록태그Document) for details.
+* Example File : [05목록태그V2.html](https://github.com/hi-choi/web3set/blob/master/02%EA%B8%80%EC%9E%90%ED%83%9C%EA%B7%B8V2.html)
+
 ## 6. Image tag
 ## 7. Table tag
 ## 8. Semantic tags
