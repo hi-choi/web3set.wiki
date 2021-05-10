@@ -67,9 +67,9 @@ Basic structure of html document <br>
 
 ***
 # Example
-1. Create Membership Form
-[Code](https://github.com/hi-choi/web3set/blob/master/10join.html)
-[Output screen](https://github.com/hi-choi/web3set/blob/master/wikiImg/img1_example.PNG)
+## 1. Create Membership Form<br>
+[Code](https://github.com/hi-choi/web3set/blob/master/10join.html) <br>
+[Output screen image](https://github.com/hi-choi/web3set/blob/master/wikiImg/img1_example.PNG)<br>
 2. layout 1 (float 활용)
 3. layout 1 (grid 활용)
 4. layout 2 (float 활용)
