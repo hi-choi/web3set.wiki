@@ -22,7 +22,7 @@ Basic structure of html document <br>
 **oblique** : em, i <br>
 **Highlighting** : mark <br>
 **Strikethrough** : del <br>
-**Text Background Color** : ins <br>
+**Added text** : ins <br>
 **Superscript, Subscript** : sub, sup <br>
 **Advanced Formula** : latex <br>
 **Quote** : q, blockquote <br>
