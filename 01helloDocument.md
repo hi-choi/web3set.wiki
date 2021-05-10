@@ -4,28 +4,29 @@ HTML DOCUMENT STRUCTURE
 Document
 ---
 
-* 현재 문서가 HTML문서임을 알려줌
+* Shows that the current document is an HTML document
 <pre>
 <code> &#60!Doctype html&#62 </code> 
 </pre>
 
-* HTML 문서가 무슨 언어로 작성되었는지를 알려줌
+* Tells what language the HTML document is written in
 <pre>
 <code> &#60html lang = "ko"&#62</code>
 </pre>
 
-* HTML head 영역<br>
-  * 실제 화면에 출력 X 
-  * 페이지의 제목, 스타일, 인코딩 방식 등을 설정
+* HTML head Area<br>
+  * It is not actually displayed on the screen.
+  * Set the page title, style, encoding method, etc.
 <pre>
 <code> &#60head&#62
-   &#60meta charset="인코딩 방식"&#62
-   &#60title&#62제목지정&#60/title&#62
-   &#60style&#62스타일지정&#60/style&#62
+   &#60meta charset="encoding method"&#62
+   &#60title&#62Set Title&#60/title&#62
+   &#60style&#62Set Style&#60/style&#62
  &#60/head&#62
 </code></pre>
-* HTML body 영역<br>
-  * 실제 화면에 출력 O
+
+* HTML body Area<br>
+  * It is actually displayed on the screen.
 <pre>
 <code> &#60body&#62
    &#60h1&#62Hello, World!!&#60/h1&#62
@@ -36,6 +37,6 @@ Document
 ---------------------------
 Code
 ----
-html : [01hello.html](https://github.com/hi-choi/web3set/blob/master/01hello.html)
+html : [01helloV2.html](https://github.com/hi-choi/web3set/blob/master/01hello.html)
 
-[이전문서](https://github.com/hi-choi/web3set/wiki)
+[Previous document](https://github.com/hi-choi/web3set/wiki)
