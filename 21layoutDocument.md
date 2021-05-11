@@ -26,36 +26,36 @@ Document
 <code>&#60!-- Fixed Width --&#62
 &#60div class="container bg box"&#62
    &#60div class="row"&#62
-   &#60div class="box2 col-1"&#621&#60/div&#62
-   &#60div class="box2 col-1"&#622&#60/div&#62
-   &#60div class="box2 col-1"&#623&#60/div&#62
-   &#60div class="box2 col-1"&#624&#60/div&#62
-   &#60div class="box2 col-1"&#625&#60/div&#62
-   &#60div class="box2 col-1"&#626&#60/div&#62
-   &#60div class="box2 col-1"&#627&#60/div&#62
-   &#60div class="box2 col-1"&#628&#60/div&#62
-   &#60div class="box2 col-1"&#629&#60/div&#62
-   &#60div class="box2 col-1"&#6210&#60/div&#62
-   &#60div class="box2 col-1"&#6211&#60/div&#62
-   &#60div class="box2 col-1"&#6212&#60/div&#62
+   &#60div class="box2 col-1"&#62 1 &#60/div&#62
+   &#60div class="box2 col-1"&#62 2 &#60/div&#62
+   &#60div class="box2 col-1"&#62 3 &#60/div&#62
+   &#60div class="box2 col-1"&#62 4 &#60/div&#62
+   &#60div class="box2 col-1"&#62 5 &#60/div&#62
+   &#60div class="box2 col-1"&#62 6 &#60/div&#62
+   &#60div class="box2 col-1"&#62 7 &#60/div&#62
+   &#60div class="box2 col-1"&#62 8 &#60/div&#62
+   &#60div class="box2 col-1"&#62 9 &#60/div&#62
+   &#60div class="box2 col-1"&#62 10 &#60/div&#62
+   &#60div class="box2 col-1"&#62 11 &#60/div&#62
+   &#60div class="box2 col-1"&#62 12 &#60/div&#62
    &#60/div&#62      
 &#60/div&#62    
 &#60hr&#62
 &#60!-- Flow Width --&#62
 &#60div class="container-fluid bg box"&#62
    &#60div class="row"&#62
-   &#60div class="box2 col-1"&#621&#60/div&#62
-   &#60div class="box2 col-1"&#622&#60/div&#62
-   &#60div class="box2 col-1"&#623&#60/div&#62
-   &#60div class="box2 col-1"&#624&#60/div&#62
-   &#60div class="box2 col-1"&#625&#60/div&#62
-   &#60div class="box2 col-1"&#626&#60/div&#62
-   &#60div class="box2 col-1"&#627&#60/div&#62
-   &#60div class="box2 col-1"&#628&#60/div&#62
-   &#60div class="box2 col-1"&#629&#60/div&#62
-   &#60div class="box2 col-1"&#6210&#60/div&#62
-   &#60div class="box2 col-1"&#6211&#60/div&#62
-   &#60div class="box2 col-1"&#6212&#60/div&#62
+   &#60div class="box2 col-1"&#62 1 &#60/div&#62
+   &#60div class="box2 col-1"&#62 2 &#60/div&#62
+   &#60div class="box2 col-1"&#62 3 &#60/div&#62
+   &#60div class="box2 col-1"&#62 4 &#60/div&#62
+   &#60div class="box2 col-1"&#62 5 &#60/div&#62
+   &#60div class="box2 col-1"&#62 6 &#60/div&#62
+   &#60div class="box2 col-1"&#62 7 &#60/div&#62
+   &#60div class="box2 col-1"&#62 8 &#60/div&#62
+   &#60div class="box2 col-1"&#62 9 &#60/div&#62
+   &#60div class="box2 col-1"&#62 10 &#60/div&#62
+   &#60div class="box2 col-1"&#62 11 &#60/div&#62
+   &#60div class="box2 col-1"&#62 12 &#60/div&#62
    &#60/div&#62      
 &#60/div&#62</code> 
 </pre>
@@ -64,18 +64,18 @@ Document
 <code>&#60hr&#62&#60!-- Flowed Column width By Breakpoint --&#62
 &#60div class="container bg box"&#62
    &#60div class="row"&#62
-   &#60div class="box2 col-md"&#621&#60/div&#62
-   &#60div class="box2 col-md"&#622&#60/div&#62
-   &#60div class="box2 col-md"&#623&#60/div&#62
+   &#60div class="box2 col-md"&#62 1 &#60/div&#62
+   &#60div class="box2 col-md"&#62 2 &#60/div&#62
+   &#60div class="box2 col-md"&#62 3 &#60/div&#62
    &#60/div&#62      
 &#60/div&#62  
       
 &#60hr&#62&#60!-- Fixed Column Width --&#62
 &#60div class="container bg box"&#62
    &#60div class="row"&#62
-   &#60div class="box2 col"&#621&#60/div&#62
-   &#60div class="box2 col"&#622&#60/div&#62
-   &#60div class="box2 col"&#623&#60/div&#62
+   &#60div class="box2 col"&#62 1 &#60/div&#62
+   &#60div class="box2 col"&#62 2 &#60/div&#62
+   &#60div class="box2 col"&#62 3 &#60/div&#62
    &#60/div&#62      
 &#60/div&#62</code> 
 </pre>
