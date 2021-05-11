@@ -59,7 +59,7 @@ Basic structure of html document <br>
 7. layout style
 
 ***
-# JAVASCRIPT
+# JavaScript
 
 
 ***
@@ -86,10 +86,21 @@ Basic structure of html document <br>
 ***
 # Example
 ## 1. Create Membership Form<br>
+use only HTML5
 [Code](https://github.com/hi-choi/web3set/blob/master/10join.html) <br>
 [Output screen image](https://github.com/hi-choi/web3set/blob/master/wikiImg/img1_example.PNG)<br>
-2. layout 1 (float 활용)
-3. layout 1 (grid 활용)
-4. layout 2 (float 활용)
-5. layout 2 (grid 활용)
-6. bootstrap 적용
+
+## 2. Basic Layout <br>
+use HTML5, CSS3
+layout1 <br>
+[Code](#) <br>
+[Output screen image](#) <br>
+layout2 <br>
+[Code](#) <br>
+[Output screen image](#) <br>
+
+## 3. SemiProject 1
+use HTML5, CSS3, JavaScript
+
+## 4. SemiProject 2
+use Bootstrap, JavaScript
