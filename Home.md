@@ -43,6 +43,19 @@ Basic structure of html document <br>
 * Example File : [05목록태그V2.html](https://github.com/hi-choi/web3set/blob/master/05%EB%AA%A9%EB%A1%9D%ED%83%9C%EA%B7%B8V2.html)
 
 ## 6. Image tag
+<pre><code> &#60img src="" alt="" width="" height="" </code></pre>
+**src** : Specifies the image path to be represented in the document. <br>
+**alt** : Define what to output on behalf of the image if it fails to load it. <br>
+**width, height** : Specify the size of the image. <br>
+**figure, figcaption** : Specify image title. <br>
+<pre>
+<code>&#60figure&#62
+ &#60img src=""&#62
+ &#60figcaption&#62image1-1&#60/figcaption&#62
+&#60/figure&#62</code>
+</pre>
+* Example File : [06이미지태그.html](https://github.com/hi-choi/web3set/blob/master/06%EC%9D%B4%EB%AF%B8%EC%A7%80%ED%83%9C%EA%B7%B8.html)
+
 ## 7. Table tag
 ## 8. Semantic tags
 ## 9. Form tag, 11.html5form
@@ -86,7 +99,7 @@ Basic structure of html document <br>
 ***
 # Example
 ## 1. Create Membership Form<br>
-use only HTML5
+use only HTML5 <br>
 [Code](https://github.com/hi-choi/web3set/blob/master/10join.html) <br>
 [Output screen image](https://github.com/hi-choi/web3set/blob/master/wikiImg/img1_example.PNG)<br>
 
