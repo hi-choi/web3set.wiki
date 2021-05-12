@@ -56,7 +56,7 @@ Basic structure of html document <br>
 * Example File : [05목록태그V2.html](https://github.com/hi-choi/web3set/blob/master/05%EB%AA%A9%EB%A1%9D%ED%83%9C%EA%B7%B8V2.html)
 
 ## 6. Image tag
-<pre><code> &#60img src="" alt="" width="" height="" </code></pre>
+<pre><code> &#60img src="" alt="" width="" height=""&#62 </code></pre>
 **src** : Specifies the image path to be represented in the document. <br>
 **alt** : Define what to output on behalf of the image if it fails to load it. <br>
 **width, height** : Specify the size of the image. <br>
