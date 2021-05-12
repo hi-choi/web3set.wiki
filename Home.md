@@ -1,14 +1,16 @@
-Welcome to the web3set wiki!
+Welcome to the web3set wiki!<br>
 It covers the web front-end languages HTML5, CSS3, and JAVASCRIPT.<br>
-In addition, it covers bootstraps.
-
+Also, it covers bootstraps.<br>
+* web3set : HTML, CSS, JavaScript
+  * HTML : model management
+  * CSS : view management
+  * JavaScript : control management
 ***
 # **HTML5**
 ## 1. HTML document structure
 Basic structure of html document <br>
 * Please refer to the [link](01helloDocument) for details.
 * Example File : [01helloV2.html](https://github.com/hi-choi/web3set/blob/master/01helloV2.html)
-
 
 ## 2. Letter tag
 **Title tag** : h1, h2, h3, h4, h5, h6 <br>
@@ -96,7 +98,22 @@ css : Language used to define how html elements look in various media (web/mobil
 ***
 # JavaScript
 ## 1. How to use JavaScript
+**JavaScript** : Programming language designed to dynamically control web documents
+* Please refer to the [link](howToUseJSDocument) for details.
+* Example File : [12hello.html](https://github.com/hi-choi/web3set/blob/master/27javascript.html), [hello.js](https://github.com/hi-choi/web3set/blob/master/js/hello.js)
+
 ## 2. data type
+* Please refer to the [link](datatypeDocument) for details.
+* Example File : [12hello.html](https://github.com/hi-choi/web3set/blob/master/28datatype.html)
+
+## 3. condition
+* Please refer to the [link](conditionDocument) for details.
+* Example File : [12hello.html](https://github.com/hi-choi/web3set/blob/master/29condition.html)
+
+## 4. loop
+* Please refer to the [link](loopDocument) for details.
+* Example File : [12hello.html](https://github.com/hi-choi/web3set/blob/master/30loop.html)
+
 
 ***
 # Bootstrap 
