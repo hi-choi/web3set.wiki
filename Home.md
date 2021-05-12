@@ -145,7 +145,8 @@ Basic structure of html document <br>
     &#60!--&#60td&#62 5 &#60/td&#62 --&#62
 &#60/tr&#62
 &#60/table&#62</code></pre>
-
+* Please refer to the [link](07테이블태그Document) for details.
+* Example File : [07테이블태그.html](https://github.com/hi-choi/web3set/blob/master/07%ED%85%8C%EC%9D%B4%EB%B8%94%ED%83%9C%EA%B7%B8.html)
 ## 8. Semantic tags
 ## 9. Form tag, 11.html5form
 ## 10. join 
