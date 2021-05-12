@@ -21,17 +21,35 @@ JavaScript : Programming language designed to dynamically control web documents
     * Execute using script tag inside head or body tags
     * Execute when a specific event occurs by using the attribute starting with onxxx
 <pre>
-<code>
-</code>
+<code>&#60head&#62
+  &#60script&#62
+    //javascript code
+  &#60/script&#62
+&#60/head&#62</code>
 </pre>
+
+<pre>
+<code>&#60body&#62
+  &#60script&#62
+    //javascript code
+  &#60/script&#62
+&#60/body&#62</code>
+</pre>
+
+<pre><code>&#60div&#62&#60button type="button" onclick="alert('Hello, World!!')"&#62Click!&#60/button&#62&#60/div&#62</code></pre>
   * external
     * Define style in independent js file
     * By using the src attribute of the script tag, you can designate a separately created js file.
     * The declaration position is designated at the end of the body.
 <pre>
-<code>
-</code>
+<code>&#60body&#62
+  &#60script src="js/hello.js"&#62&#60/script&#62
+&#60/body&#62</code>
 </pre>
+<pre>
+<code>//javascript code
+alert('Hello, World from js');</code></pre>
+
 ---------------------------
 Code
 ----
