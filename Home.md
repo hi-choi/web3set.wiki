@@ -39,7 +39,6 @@ Basic structure of html document <br>
 * Internal Link(Bookmark)
 <pre><code>&#60a href = "#name"&#62
 &#60a id = "name"&#62</code></pre>
-* Please refer to the [link](04링크태그Document) for details.
 * Example File : [04링크태그.html](https://github.com/hi-choi/web3set/blob/master/04%EB%A7%81%ED%81%AC%ED%83%9C%EA%B7%B8.html)
 
 ## 5. List tag
