@@ -82,17 +82,21 @@ Basic structure of html document <br>
 
 ***
 # CSS3
-1. How to use CSS
-2. css selector
-3. box style
-4. text style
-5. background style
-6. table style
-7. layout style
+## 1. How to use CSS
+css : Language used to define how html elements look in various media (web/mobile/PC/TV, etc.)
+* Please refer to the [link](howToUseCssDocument) for details.
+* Example File : [12hello.html](https://github.com/hi-choi/web3set/blob/master/12hellocss.html), [12hellocss.css](https://github.com/hi-choi/web3set/blob/master/css/12hellocss.css)
+## 2. css selector
+## 3. box style
+## 4. text style
+## 5. background style
+## 6. table style
+## 7. layout style
 
 ***
 # JavaScript
-
+## 1. How to use JavaScript
+## 2. data type
 
 ***
 # Bootstrap 
