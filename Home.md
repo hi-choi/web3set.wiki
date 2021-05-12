@@ -34,7 +34,7 @@ Basic structure of html document <br>
 **a(anchor)** : Tags to create links <br>
 **Hypertext** : Text that allows readers to have immediate access from one document to another through references (hyperlinks).
 * Please refer to the [link](04링크태그Document) for details.
-* Example File : [04링크태그V2.html](https://github.com/hi-choi/web3set/blob/master/04%EB%A7%81%ED%81%AC%ED%83%9C%EA%B7%B8V2.html)
+* Example File : [04링크태그.html](https://github.com/hi-choi/web3set/blob/master/04%EB%A7%81%ED%81%AC%ED%83%9C%EA%B7%B8.html)
 
 ## 5. List tag
 **Unordered list** : ul, li <br>
@@ -53,7 +53,7 @@ Basic structure of html document <br>
   &#60li&#62three&#60/li&#62
 &#60/ol&#62</code></pre>
 
-* Example File : [05목록태그V2.html](https://github.com/hi-choi/web3set/blob/master/05%EB%AA%A9%EB%A1%9D%ED%83%9C%EA%B7%B8V2.html)
+* Example File : [05목록태그.html](https://github.com/hi-choi/web3set/blob/master/05%EB%AA%A9%EB%A1%9D%ED%83%9C%EA%B7%B8.html)
 
 ## 6. Image tag
 <pre><code> &#60img src="" alt="" width="" height=""&#62 </code></pre>
