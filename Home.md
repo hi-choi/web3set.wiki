@@ -45,13 +45,12 @@ Basic structure of html document <br>
 **Unordered list** : ul, li <br>
 **Ordered list** : ol, li <br>
 **ul tag bullet type** : disc(⦁), circle(∘), squre(￭) <br>
-**ol tag bullet type** : 1(1,2,3), a(a,b,c), A(A,B,C), i(ⅰ,ⅱ,ⅲ), I(Ⅰ,Ⅱ,Ⅲ) <br>
 <pre><code> &#60ul type="circle"&#62
   &#60li&#62one&#60/li&#62
   &#60li&#62two&#60/li&#62
   &#60li&#62three&#60/li&#62
 &#60/ul&#62</code></pre>
-
+**ol tag bullet type** : 1(1,2,3), a(a,b,c), A(A,B,C), i(ⅰ,ⅱ,ⅲ), I(Ⅰ,Ⅱ,Ⅲ) <br>
 <pre><code> &#60ol type="A"&#62
   &#60li&#62one&#60/li&#62
   &#60li&#62two&#60/li&#62
@@ -61,10 +60,10 @@ Basic structure of html document <br>
 * Example File : [05목록태그.html](https://github.com/hi-choi/web3set/blob/master/05%EB%AA%A9%EB%A1%9D%ED%83%9C%EA%B7%B8.html)
 
 ## 6. Image tag
-<pre><code> &#60img src="" alt="" width="" height=""&#62 </code></pre>
 **src** : Specifies the image path to be represented in the document. <br>
 **alt** : Define what to output on behalf of the image if it fails to load it. <br>
 **width, height** : Specify the size of the image. <br>
+<pre><code> &#60img src="" alt="" width="" height=""&#62 </code></pre>
 **figure, figcaption** : Specify image title. <br>
 <pre>
 <code>&#60figure&#62
@@ -80,7 +79,6 @@ Basic structure of html document <br>
 * Example File : [07테이블태그.html](https://github.com/hi-choi/web3set/blob/master/07%ED%85%8C%EC%9D%B4%EB%B8%94%ED%83%9C%EA%B7%B8.html)
 ## 8. Semantic tags
 ## 9. Form tag, 11.html5form
-## 10. join 
 
 ***
 # CSS3
@@ -120,9 +118,9 @@ Basic structure of html document <br>
 ***
 # Example
 ## 1. Create Membership Form<br>
-use only HTML5 <br>
-[Code](https://github.com/hi-choi/web3set/blob/master/10join.html) <br>
-[Output screen image](https://github.com/hi-choi/web3set/blob/master/wikiImg/img1_example.PNG)<br>
+* use only HTML5 <br>
+* [Code](https://github.com/hi-choi/web3set/blob/master/10join.html) <br>
+* [Output screen image](https://github.com/hi-choi/web3set/blob/master/wikiImg/img1_example.PNG)<br>
 
 ## 2. Basic Layout <br>
 use HTML5, CSS3
