@@ -4,12 +4,15 @@ How To Use CSS
 Document
 ---
 css : Language used to define how html elements look in various media (web/mobile/PC/TV, etc.)
-* selector : html element to apply css
-* Declaration
+### **Selector**
+* html element to apply css
+
+### **Declaration**
   * The part that defines one or more styles
   * Consist of attribute name and attribute value
   * When one declaration ends, it ends with ;
-* How to apply style
+
+### **How to apply style**
   * inline : Apply style using style attribute of each tag
 <pre>
 <code>&#60h1&#62hello CSS&#60/h1&#62
