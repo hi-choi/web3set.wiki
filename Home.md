@@ -32,7 +32,13 @@ Basic structure of html document <br>
 
 ## 4. Link tag
 **a(anchor)** : Tags to create links <br>
-**Hypertext** : Text that allows readers to have immediate access from one document to another through references (hyperlinks).
+**Hypertext** : Text that allows readers to have immediate access from one document to another through hyperlinks.
+* External Link
+<pre><code>&#60a href = "path"&#62</code></pre>
+
+* Internal Link(Bookmark)
+<pre><code>&#60a href = "#name"&#62
+&#60a id = "name"&#62</code></pre>
 * Please refer to the [link](04링크태그Document) for details.
 * Example File : [04링크태그.html](https://github.com/hi-choi/web3set/blob/master/04%EB%A7%81%ED%81%AC%ED%83%9C%EA%B7%B8.html)
 
