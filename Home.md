@@ -38,8 +38,21 @@ Basic structure of html document <br>
 
 ## 5. List tag
 **Unordered list** : ul, li <br>
-**Ordered list** : ol, li
-* Please refer to the [link](05목록태그Document) for details.
+**Ordered list** : ol, li <br>
+**ul tag bullet type** : disc(⦁), circle(∘), squre(￭) <br>
+**ol tag bullet type** : 1(1,2,3), a(a,b,c), A(A,B,C), i(ⅰ,ⅱ,ⅲ), I(Ⅰ,Ⅱ,Ⅲ) <br>
+<pre><code> &#60ul type="circle"&#62
+  &#60li&#62one&#60/li&#62
+  &#60li&#62two&#60/li&#62
+  &#60li&#62three&#60/li&#62
+&#60/ul&#62</code></pre>
+
+<pre><code> &#60ol type="A"&#62
+  &#60li&#62one&#60/li&#62
+  &#60li&#62two&#60/li&#62
+  &#60li&#62three&#60/li&#62
+&#60/ol&#62</code></pre>
+
 * Example File : [05목록태그V2.html](https://github.com/hi-choi/web3set/blob/master/05%EB%AA%A9%EB%A1%9D%ED%83%9C%EA%B7%B8V2.html)
 
 ## 6. Image tag
