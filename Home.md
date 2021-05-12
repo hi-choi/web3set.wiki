@@ -100,19 +100,19 @@ css : Language used to define how html elements look in various media (web/mobil
 ## 1. How to use JavaScript
 **JavaScript** : Programming language designed to dynamically control web documents
 * Please refer to the [link](howToUseJSDocument) for details.
-* Example File : [12hello.html](https://github.com/hi-choi/web3set/blob/master/27javascript.html), [hello.js](https://github.com/hi-choi/web3set/blob/master/js/hello.js)
+* Example File : [27javascript.html](https://github.com/hi-choi/web3set/blob/master/27javascript.html), [hello.js](https://github.com/hi-choi/web3set/blob/master/js/hello.js)
 
 ## 2. data type
 * Please refer to the [link](datatypeDocument) for details.
-* Example File : [12hello.html](https://github.com/hi-choi/web3set/blob/master/28datatype.html)
+* Example File : [28datatype.html](https://github.com/hi-choi/web3set/blob/master/28datatype.html)
 
 ## 3. condition
 * Please refer to the [link](conditionDocument) for details.
-* Example File : [12hello.html](https://github.com/hi-choi/web3set/blob/master/29condition.html)
+* Example File : [29condition.html](https://github.com/hi-choi/web3set/blob/master/29condition.html)
 
 ## 4. loop
 * Please refer to the [link](loopDocument) for details.
-* Example File : [12hello.html](https://github.com/hi-choi/web3set/blob/master/30loop.html)
+* Example File : [30loop.html](https://github.com/hi-choi/web3set/blob/master/30loop.html)
 
 
 ***
