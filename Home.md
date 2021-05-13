@@ -128,8 +128,8 @@ for(let i=0; i < names.length; i++) {
   let result=names[i]+"/"+kors[i]+"/"+engs[i]+"/"+mats[i];
   document.write('&#60p&#62'+result+'&#60/p&#62');
 }</code></pre>
-
-* Example File : [30loop.html](https://github.com/hi-choi/web3set/blob/master/31Array.html)
+![array](https://github.com/hi-choi/web3set/blob/master/wikiImg/img1_31Array.PNG)
+* Example File : [31Array.html](https://github.com/hi-choi/web3set/blob/master/31Array.html)
 
 ***
 # Bootstrap 
