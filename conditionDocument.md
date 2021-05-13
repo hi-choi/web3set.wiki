@@ -22,10 +22,10 @@ else if (avg>=60) grd='D+';
 else grd='F'; </code></pre>
 
 ### *switch**
-* switch(조건식) {
-     case 값1 : 문장1; break;
-     case 값2 : 문장2; break;
-     case 값3 : 문장3; break;
+* switch(조건식) { <br>
+     case 값1 : 문장1; break; <br>
+     case 값2 : 문장2; break; <br>
+     case 값3 : 문장3; break; <br>
   }
 <pre><code>let kor = 99;
 let eng = 98;
@@ -47,7 +47,7 @@ switch(x){
 ---------------------------
 Code
 ----
-html : [27javascript.html](https://github.com/hi-choi/web3set/blob/master/29condition.html) <br>
+html : [29condition.html](https://github.com/hi-choi/web3set/blob/master/29condition.html) <br>
 
 Note
 ----
