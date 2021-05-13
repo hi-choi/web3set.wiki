@@ -41,6 +41,44 @@ selector : It means a method of selecting the object to apply the css style.
 &#60li&#62switch&#60/li&#62</code></pre>
 <pre><code>ol li {background: yellow;}</code></pre>
 
+### **Pseudo class selector**
+* It does not actually exist in the element, but refers to a selector created by treating the class as if it were declared.
+* The declaration method is 'tag name: pseudo class name'.
+* There are pseudo-classes applied to the a tag and pseudo-classes that respond to user actions.
+* a tag pseudo-class
+<pre><code>&#60a href="#"&#62google&#60/a&#62</code></pre>
+<pre><code>a:link {text-decoration : none; color : red;}
+a:visited {text-decoration: none; color:red;}
+a:hover {text-decoration: underline; color:blue;}
+a:active {text-decoration: underline; color:orange;}</code></pre>
+
+* reactive pseudo-class
+<pre><code>&#60div&#62Id&#60input type="text"&#62&#60/div&#62
+&#60div&#62password&#60input type="password"&#62&#60/div&#62/code></pre>
+<pre><code>div input:hover {background:yellow;}
+div input:focus {background:gold;}</code></pre>
+
+### **structural pseudo-class**
+* Select an element at a specific position in the html element hierarchy.
+* :first-child, :last-child, :nth-child()
+<pre><code>&#60ul&#62Wish list&#60/ul&#62
+&#60li&#62playstation&#60/li&#62
+&#60li&#62x-box&#60/li&#62
+&#60li&#62switch&#60/li&#62</code></pre>
+<pre><code>ul li:first-child {color:blue}
+ul li:last-child {color:red}ul li:nth-child(odd) {color:green}
+ul li:nth-child(2) {color:lime}</code></pre>
+
+### **Attribute selector**
+* Styles the element with the specified attribute or specific attribute value.
+<pre><code>&#60div&#62Id&#60input type="text"&#62&#60/div&#62
+&#60div&#62password&#60input type="password"&#62&#60/div&#62
+&#60div&#62gender&#60input type="radio"&#62M
+&#60input type="radio"&#62W&#60/div&#62</code></pre>
+<pre><code>input[type="text"] {background:yellow;}
+input[type="password"] {background:aqua;}
+input[type="radio"]:checked {display:none;}</code></pre>
+
 ---------------------------
 Code
 ----
