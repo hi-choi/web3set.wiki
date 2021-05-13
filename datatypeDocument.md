@@ -19,7 +19,8 @@ let bool2 = "10<5";</pre>
 
 * null
   * If the target type is not set and there is no value, null is output.
-<pre><code>let nullOne=null;</pre>
+<pre><code>let nullOne=null;
+document.write("&#60p&#62"+nullOne+"&#60/p&#62");</code></pre>
 
 * object
   * Assign multiple type values to a single variable.
@@ -29,7 +30,7 @@ let bool2 = "10<5";</pre>
     * To access an object function, use **_objectName.functionName_**
   * When calling an object that does not exist, **_undefined_** is displayed.
 <pre>
-<code>let person = {name:'혜교', kor:99, eng:98, mat:99};
+<code>let person = {name:'Tom', kor:99, eng:98, mat:99};
 document.write("&#60p&#62"+person+"&#60/p&#62");
 document.write("&#60p&#62"+person.name+"&#60/p&#62");
 document.write("&#60p&#62"+person.kor+"&#60/p&#62");
@@ -40,15 +41,79 @@ document.write("&#60p&#62"+person.mat+"&#60/p&#62");</code>
 
 
 ### **Data type conversion**
-  * **alert('content')** : Display in the warning dialog box.
-  * **document.write('content')** : Print in browser.
-  * **ElementName.innerHtml('content')** : Print to a specific element in the document.
-  * **console.log('content')** : Print to the console in the browser.
+  * JavaScript is flexible in type checking of variables (weakly typed)
+  * In other words, you can assign a different type of value to a variable that has already been declared.
+<pre><code>let one=123;
+document.write("&#60p&#62"+one+"&#60/p&#62");
+one = 'Hello';
+document.write("&#60p&#62"+one+"&#60/p&#62");
+</code></pre>
+
+  * number to string (auto)
+<pre><code>let two= 10+'Hello';
+document.write("&#60p&#62"+two+"&#60/p&#62");
+</code></pre>
+
+  * string to number (auto)
+<pre><code>let three= '3' * '5';
+document.write("&#60p&#62"+three+"&#60/p&#62");
+</code></pre>
+
+  * NaN output when conversion to letters or numbers fails
+    * NaN : Not a Number
+<pre><code>let four = 'World' - 999;
+document.write("&#60p&#62"+four+"&#60/p&#62");
+</code></pre>
+
+  * Number, String, parseInt, parseFloat
+<pre><code>document.write("&#60p&#62"+Number('123')+"&#60/p&#62");
+document.write("&#60p&#62"+String(123)+"&#60/p&#62");
+document.write("&#60p&#62"+parseInt('123')+"&#60/p&#62");
+document.write("&#60p&#62"+parseFloat('123')+"&#60/p&#62");</code></pre>
+
+  * Number vs parseInt
+    Ex1) When converting 001
+<pre><code>document.write("&#60p&#62"+Number('001')+"&#60/p&#62");
+document.write("&#60p&#62"+parseInt('001')+"&#60/p&#62");</code></pre>
+
+   Ex2) When converting 2021년
+<pre><code>document.write("&#60p&#62"+Number('001')+"&#60/p&#62");
+document.write("&#60p&#62"+parseInt('001')+"&#60/p&#62");</code></pre>
+
+   Ex3) When converting 총32500원
+<pre><code>document.write("&#60p&#62"+Number('총32500원')+"&#60/p&#62");
+document.write("&#60p&#62"+parseInt('총32500원')+"&#60/p&#62");;</code></pre>
+
 
 ### **Operator**
-  * inline
-    * Execute using script tag inside head or body tags
-    * Execute when a specific event occurs by using the attribute starting with onxxx
+  * Increase(++) and Decrease(--)
+<pre><code>let x = 10; y=10;
+//++x + 3 =&#62 11+3
+document.write("&#60p&#62"+(++x+3)+"&#60/p&#62");
+//x++ + 3 =&#62 10+3
+x=10;
+document.write("&#60p&#62"+(x+++3)+"&#60/p&#62");
+</code></pre>
+
+  * Equality(==) and Identity(===)
+    * equality : Check whether the values match.
+    * identity : Check for the equality of values and types.
+<pre><code>let a=3, b=3, c='3';
+document.write("&#60p&#62"+(a==b)+"&#60/p&#62");
+document.write("&#60p&#62"+(a===b)+"&#60/p&#62");
+document.write("&#60p&#62"+(a==c)+"&#60/p&#62"); // Automatic conversion
+document.write("&#60p&#62"+(a===c)+"&#60/p&#62");</code></pre>
+
+  * typeof()
+    * Check about variable types;
+<pre><code>let a=3;
+let c='3';
+let str1 = "Hello, World!!";
+let person = {name:'Tom', kor:99, eng:98, mat:99};
+document.write("&#60p&#62"+typeof(a)+"&#60/p&#62"); 
+document.write("&#60p&#62"+typeof(c)+"&#60/p&#62");
+document.write("&#60p&#62"+typeof(str1)+"&#60/p&#62");
+document.write("&#60p&#62"+typeof(person)+"&#60/p&#62");</code></pre>
 
 ---------------------------
 Code
