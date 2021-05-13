@@ -4,7 +4,7 @@ Loop
 Document
 ---
 ### **for**
-* for (Initial value; conditional; increase or decrease) {sentence;}
+* for (Initial value; conditional; increase or decrease) { sentence; }
 <pre>
 <code>let result="&#60p&#62";
 for(let i=1;i<=10;i++){
@@ -13,7 +13,7 @@ for(let i=1;i<=10;i++){
 document.write(result+"&#60/p&#62");</code></pre>
 
 ### **while**
-* while(conditional) {sentence; Increse or decrese;}
+* while(conditional) { sentence; Increse or decrese; }
 <pre>
 <code>let j=1;
 let result="&#60p&#62";
@@ -24,15 +24,15 @@ while(j<=10){
 document.write(result+"&#60/p&#62");</code></pre>
 
 ### **Object loop**
-* for in
-  ex1) 객체가 하나인 경우
+* for in <br>
+  ex1) one object
 <pre><code>let person ={name:'Tom',kor:99,eng:98,mat:99};        
 for(let prop of person){
     document.write("&#60p&#62"+person[prop]+"&#60/p&#62");
   }
 }</code></pre>
 
-  ex2) 객체가 여러개인 경우
+  ex2) multiple objects
 <pre><code>&#60!-- 객체의 위치값 출력 (몇번째 객체인지) --&#62
 let persons = [{name:'Tom', age:35},{name:'Jane', age:29},{name:'Alice', age:41}];         
 for(let idx in persons){
