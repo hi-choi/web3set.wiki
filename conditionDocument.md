@@ -21,11 +21,11 @@ else if (avg>=70) grd='C+';
 else if (avg>=60) grd='D+';
 else grd='F'; </code></pre>
 
-### *switch**
-* switch(조건식) { <br>
-     case 값1 : 문장1; break; <br>
-     case 값2 : 문장2; break; <br>
-     case 값3 : 문장3; break; <br>
+### **switch**
+* switch(conditional) { <br>
+     case value1 : sentence1; break; <br>
+     case value2 : sentence2; break; <br>
+     case value3 : sentence3; break; <br>
   }
 <pre><code>let kor = 99;
 let eng = 98;
