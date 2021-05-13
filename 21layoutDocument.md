@@ -13,8 +13,6 @@ Document
 &#60hr&#62
 &#60div class="container-fluid bg box"&#62Flow width&#60/div&#62 </code> 
 </pre>
-![layout](#)
- 
 
 * Grid System
   * Bootstrap uses a responsive 12-row grid system
@@ -98,7 +96,6 @@ Document
             &#60div class="col-md"&#62footer&#60/div&#62&#60/footer&#62  
 &#60/div&#62 </code> 
 </pre>
-![layout]()
 
 ---------------------------
 Code
