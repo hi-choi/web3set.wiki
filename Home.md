@@ -90,7 +90,7 @@ css : Language used to define how html elements look in various media (web/mobil
 * Example File : [12hello.html](https://github.com/hi-choi/web3set/blob/master/12hellocss.html), [12hellocss.css](https://github.com/hi-choi/web3set/blob/master/css/12hellocss.css)
 
 ## 2. css selector
-selector : 
+selector : It means a method of selecting the object to apply the css style.
 * Please refer to the [link](selectorCssDocument) for details.
 * Example File : [13selector.html](https://github.com/hi-choi/web3set/blob/master/13selector.html)
 
