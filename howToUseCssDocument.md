@@ -56,7 +56,7 @@ css : Language used to define how html elements look in various media (web/mobil
 ---------------------------
 Code
 ----
-html : [12hellocss.css](https://github.com/hi-choi/web3set/blob/master/12hellocss.html) <br>
+html : [12hellocss.html](https://github.com/hi-choi/web3set/blob/master/12hellocss.html) <br>
 css : [12hellocss.css](https://github.com/hi-choi/web3set/blob/master/css/12hellocss.css) <br>
 
 Note
