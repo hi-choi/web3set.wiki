@@ -114,6 +114,22 @@ css : Language used to define how html elements look in various media (web/mobil
 * Please refer to the [link](loopDocument) for details.
 * Example File : [30loop.html](https://github.com/hi-choi/web3set/blob/master/30loop.html)
 
+## 5. Array
+* Array : Data structure consisting of several values of the same kind.
+  * variable name = [value1, value2, value3];
+  * variable name = Array(value1, value2, value3);
+  * variable name = new Array(value1, value2, value3);
+<pre><code>let names = ['Tom','Jane','Alice'];
+let kors = [99, 98, 99];
+let engs = Array(54,65,76);
+let mats = new Array(43,65,76);
+
+for(let i=0; i < names.length; i++) {
+  let result=names[i]+"/"+kors[i]+"/"+engs[i]+"/"+mats[i];
+  document.write('&#60p&#62'+result+'&#60/p&#62');
+}</code></pre>
+
+* Example File : [30loop.html](https://github.com/hi-choi/web3set/blob/master/31Array.html)
 
 ***
 # Bootstrap 
