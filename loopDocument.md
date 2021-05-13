@@ -1,7 +1,7 @@
 
-Data Type
-=======================
 Loop
+=======================
+Document
 ---
 ### **for**
 * for (Initial value; conditional; increase or decrease) {sentence;}
