@@ -1,0 +1,55 @@
+
+Data Type
+=======================
+Condition
+---
+### **if**
+* if() {}
+* if() {} else {}
+* if() {} else if {} else {}
+<pre>
+<code>let kor = 99;
+let eng = 98;
+let mat = 99;
+let grd = 'F';
+tot = kor + eng + mat;
+avg = tot / 3;
+
+if (avg >= 90) grd = 'A+';
+else if (avg>=80) grd='B+';
+else if (avg>=70) grd='C+';
+else if (avg>=60) grd='D+';
+else grd='F'; </code></pre>
+
+### *switch**
+* switch(조건식) {
+     case 값1 : 문장1; break;
+     case 값2 : 문장2; break;
+     case 값3 : 문장3; break;
+  }
+<pre><code>let kor = 99;
+let eng = 98;
+let mat = 99;
+let grd = 'F';
+tot = kor + eng + mat;
+avg = tot / 3;
+
+let x = Math.floor(avg/10);
+switch(x){
+  case 10 :
+  case 9 : grd = 'A+'; break;
+  case 8 : grd = 'B+'; break;
+  case 7 : grd = 'C+'; break;
+  case 6 : grd = 'D+'; break;
+  default: grd='F';
+}
+</code></pre>
+---------------------------
+Code
+----
+html : [27javascript.html](https://github.com/hi-choi/web3set/blob/master/29condition.html) <br>
+
+Note
+----
+
+[Previous Document](https://github.com/hi-choi/web3set/wiki)
