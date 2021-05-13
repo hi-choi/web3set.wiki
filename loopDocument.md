@@ -11,6 +11,7 @@ for(let i=1;i<=10;i++){
   result += i + " ";
 }
 document.write(result+"&#60/p&#62");</code></pre>
+![for](https://github.com/hi-choi/web3set/blob/master/wikiImg/img1_30loop.PNG)
 
 ### **while**
 * while(conditional) { sentence; Increse or decrese; }
@@ -22,6 +23,8 @@ while(j<=10){
    j++;
 }
 document.write(result+"&#60/p&#62");</code></pre>
+![while](https://github.com/hi-choi/web3set/blob/master/wikiImg/img1_30loop.PNG)
+
 
 ### **Object loop**
 * for in <br>
@@ -31,31 +34,37 @@ for(let prop of person){
     document.write("&#60p&#62"+person[prop]+"&#60/p&#62");
   }
 }</code></pre>
+![object](https://github.com/hi-choi/web3set/blob/master/wikiImg/img2_30loop.PNG)
 
   ex2) multiple objects
-<pre><code>&#60!-- 객체의 위치값 출력 (몇번째 객체인지) --&#62
+<pre><code>&#60!-- Print the position value of the object (In other words, the object number) --&#62
 let persons = [{name:'Tom', age:35},{name:'Jane', age:29},{name:'Alice', age:41}];         
 for(let idx in persons){
-   document.write("&#60p&#62"+idx+"&#60/p&#62"); //위치값 출력
+   document.write("&#60p&#62"+idx+"&#60/p&#62");
 }</code></pre>
+![object](https://github.com/hi-choi/web3set/blob/master/wikiImg/img3_30loop.PNG)
 
-<pre><code>&#60!-- 각 객체의 요소 출력 --&#62
+<pre><code>&#60!-- Print each object's element --&#62
 let persons = [{name:'Tom', age:35},{name:'Jane', age:29},{name:'Alice', age:41}];         
 for(let idx in persons){
-   document.write("&#60p&#62"+persons[idx]+"&#60/p&#62"); // 배열 요소 출력
+   document.write("&#60p&#62"+persons[idx]+"&#60/p&#62");
    }
 }
 </code></pre>
+![object](https://github.com/hi-choi/web3set/blob/master/wikiImg/img4_30loop.PNG)
+
 <pre><code>
 let persons = [{name:'Tom', age:35},{name:'Jane', age:29},{name:'Alice', age:41}];         
 for(let idx in persons){
-   &#60!-- idx번째 객체의 요소들을 출력 --&#62
+   &#60!-- Display the elements of the idxth object --&#62
    let person= persons[idx]
    for(let p in person){
         document.write("&#60p&#62"+person[p]+"&#60/p&#62");
    }
 }
 </code></pre>
+![object](https://github.com/hi-choi/web3set/blob/master/wikiImg/img5_30loop.PNG)
+
 * for of
   * Similar to Iterator, hasNext, and next methods in Java.
 <pre><code>let persons = [{name:'Tom', age:35},{name:'Jane', age:29},{name:'Alice', age:41}];         
@@ -64,6 +73,7 @@ for(let person of persons){
     document.write("&#60p&#62"+person[p]+"&#60/p&#62");
   }
 }</code></pre>
+![object](https://github.com/hi-choi/web3set/blob/master/wikiImg/img6_30loop.PNG)
 
 ---------------------------
 Code
