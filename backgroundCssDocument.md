@@ -36,7 +36,7 @@ Document
        background-repeat:no-repeat;
        background-position: center;}
 </code></pre>
-![text](https://github.com/hi-choi/web3set/blob/master/wikiImg/img5_16text.PNG)
+![background](https://github.com/hi-choi/web3set/blob/master/wikiImg/img5_16background.PNG)
 
 ### **Image Sprite**
 * It refers to the technique of managing the images used in web pages by combining them into one image file.
