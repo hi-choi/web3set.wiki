@@ -1,0 +1,68 @@
+
+Background
+=======================
+Document
+---
+### **Background Color**
+* background-color
+<pre><code>&#60p style="background-color:gold;"&#62Can you this sentence?&#60/p&#62</code></pre>
+![text](https://github.com/hi-choi/web3set/blob/master/wikiImg/img1_16background.PNG)
+
+### **Background Image**
+* background-image : url(path);
+* background-repeat : no-repeat | repeat-x | repeat-y
+* background-position : center | left | right
+<pre><code>&#60div class="box box1"&#62&#60/div&#62</code></pre>
+<pre><code>.box {width:300px;height:200px;}
+.box1 {background-image: url(img/castle.png);}</code></pre>
+![text](https://github.com/hi-choi/web3set/blob/master/wikiImg/img2_16text.PNG)
+
+<pre><code>&#60div class="box box2"&#62&#60/div&#62</code></pre>
+<pre><code>.box {width:300px;height:200px;}
+.box2 {background-image: url(img/castle.png);
+       background-repeat:repeat-x;}</code></pre>
+![text](https://github.com/hi-choi/web3set/blob/master/wikiImg/img3_16text.PNG)
+
+<pre><code>&#60div class="box box3"&#62&#60/div&#62</code></pre>
+<pre><code>.box {width:300px;height:200px;}
+.box3 {background-image: url(img/castle.png);
+       background-repeat:no-repeat;}
+</code></pre>
+![text](https://github.com/hi-choi/web3set/blob/master/wikiImg/img4_16text.PNG)
+
+<pre><code>&#60ul&#62
+  &#60li&#62one&#60/li&#62
+  &#60li&#62two&#60/li&#62
+  &#60li&#62one&#60/li&#62
+  &#60li&#62one&#60/li&#62
+  &#60li&#62one&#60/li&#62
+&#60/ul&#62</code></pre>
+<pre><code>.box {width:300px;height:200px;}
+.box4 {background-image: url(img/castle.png);
+       background-repeat:no-repeat;
+       background-position: center;}
+</code></pre>
+![text](https://github.com/hi-choi/web3set/blob/master/wikiImg/img5_16text.PNG)
+
+### **Background Color**
+* background-color
+<pre><code>ul {
+   list-style-type:none;
+   margin:0;
+   padding:0;
+}
+ul li {
+   background: url(img/target.png) no-repeat left top;
+   height:35px;
+   padding-left:35px;
+}</code></pre>
+![text](https://github.com/hi-choi/web3set/blob/master/wikiImg/img6_16background.PNG)
+---------------------------
+Code
+----
+html : [16background.html](https://github.com/hi-choi/web3set/blob/master/16background.html) <br>
+
+Note
+----
+
+[Previous Document](https://github.com/hi-choi/web3set/wiki)
