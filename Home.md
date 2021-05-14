@@ -92,7 +92,7 @@ selector : It means a method of selecting the object to apply the css style.
 
 ## 5. background style
 * Please refer to the [link](backgroundCssDocument) for details.
-* Example File : [16background.html](https://github.com/hi-choi/web3set/blob/master/16background.html)
+* Example File : [16backgroundV2.html](https://github.com/hi-choi/web3set/blob/master/16backgroundV2.html)
 
 ## 6. table style
 * Please refer to the [link](tableCssDocument) for details.
