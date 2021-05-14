@@ -1,6 +1,7 @@
 
-table
+Table
 =======================
+Document
 ---
 * size : width, height
 * border : border-width, border-style, border-color, border-radius
@@ -22,7 +23,7 @@ ex5) 마우스를 대면 배경색이 변하는 테이블
 ---------------------------
 Code
 ----
-html : [18layout.html](https://github.com/hi-choi/web3set/blob/master/18layout.html) <br>
+html : [17table.html](https://github.com/hi-choi/web3set/blob/master/17table.html) <br>
 
 Note
 ----
