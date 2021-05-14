@@ -6,7 +6,7 @@ Document
 ### **Background Color**
 * background-color
 <pre><code>&#60p style="background-color:gold;"&#62Can you this sentence?&#60/p&#62</code></pre>
-![text](https://github.com/hi-choi/web3set/blob/master/wikiImg/img1_16background.PNG)
+![background](https://github.com/hi-choi/web3set/blob/master/wikiImg/img1_16background.PNG)
 
 ### **Background Image**
 * background-image : url(path);
@@ -15,20 +15,20 @@ Document
 <pre><code>&#60div class="box box1"&#62&#60/div&#62</code></pre>
 <pre><code>.box {width:300px;height:200px;}
 .box1 {background-image: url(img/castle.png);}</code></pre>
-![text](https://github.com/hi-choi/web3set/blob/master/wikiImg/img2_16text.PNG)
+![background](https://github.com/hi-choi/web3set/blob/master/wikiImg/img2_16background.PNG)
 
 <pre><code>&#60div class="box box2"&#62&#60/div&#62</code></pre>
 <pre><code>.box {width:300px;height:200px;}
 .box2 {background-image: url(img/castle.png);
        background-repeat:repeat-x;}</code></pre>
-![text](https://github.com/hi-choi/web3set/blob/master/wikiImg/img3_16text.PNG)
+![background](https://github.com/hi-choi/web3set/blob/master/wikiImg/img3_16background.PNG)
 
 <pre><code>&#60div class="box box3"&#62&#60/div&#62</code></pre>
 <pre><code>.box {width:300px;height:200px;}
 .box3 {background-image: url(img/castle.png);
        background-repeat:no-repeat;}
 </code></pre>
-![text](https://github.com/hi-choi/web3set/blob/master/wikiImg/img4_16text.PNG)
+![background](https://github.com/hi-choi/web3set/blob/master/wikiImg/img4_16background.PNG)
 
 <pre><code>&#60div class="box box4"&#62&#60/div&#62</code></pre>
 <pre><code>.box {width:300px;height:200px;}
@@ -63,11 +63,11 @@ ul li {
    height:35px;
    padding-left:35px;
 }</code></pre>
-![text](https://github.com/hi-choi/web3set/blob/master/wikiImg/img6_16background.PNG)
+![background](https://github.com/hi-choi/web3set/blob/master/wikiImg/img6_16background.PNG)
 ---------------------------
 Code
 ----
-html : [16background.html](https://github.com/hi-choi/web3set/blob/master/16background.html) <br>
+html : [16background.html](https://github.com/hi-choi/web3set/blob/master/16backgroundV2.html) <br>
 
 Note
 ----
