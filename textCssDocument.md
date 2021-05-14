@@ -96,7 +96,7 @@ Document
 <pre><code>    &#60p style="text-decoration: underline"&#62Hello, World!!&#60/p&#62
     &#60p style="text-decoration: overline"&#62Hello, World!!&#60/p&#62
     &#60p style="text-decoration: line-through"&#62Hello, World!!&#60/p&#62</code></pre>
-![text](https://github.com/hi-choi/web3set/blob/master/wikiImg/img11_14text.PNG)
+![text](https://github.com/hi-choi/web3set/blob/master/wikiImg/img11_15text.PNG)
 
 ### **text shadow**
 * You can apply a shadow effect using the text-shadow property.
