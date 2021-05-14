@@ -82,20 +82,21 @@ Document
 &#60p style="text-align:center;"&#62Can you see this sentence?&#60/p&#62
 &#60p style="text-align:left;"&#62Can you see this sentence?&#60/p&#62
 &#60p style="text-align:justify"&#62Morbi facilisis, metus vel faucibus maximus, metus diam porttitor felis, ac mollis sem risus sed felis. Donec mollis eleifend augue eu aliquam. Donec pretium erat ut ipsum gravida, ac viverra dolor pharetra. Ut finibus congue congue. Integer dui nibh, tristique in mattis sed, tempor eu ligula. Aenean viverra euismod dictum. Etiam ultrices urna ut orci feugiat maximus. Aenean quis arcu tortor. Mauris finibus bibendum fringilla. Nunc vitae ex venenatis, laoreet risus sed, tempor sem.&#60/p&#62</code></pre>
-![text](https://github.com/hi-choi/web3set/blob/master/wikiImg/img2_15text.PNG)
+![text](https://github.com/hi-choi/web3set/blob/master/wikiImg/img9_15text.PNG)
 
 
 ### **line spacing**
 * line-height
 * default : 125%
 <pre><code>&#60p style="line-height:3"&#62Morbi facilisis, metus vel faucibus maximus, metus diam porttitor felis, ac mollis sem risus sed felis. Donec mollis eleifend augue eu aliquam. Donec pretium erat ut ipsum gravida, ac viverra dolor pharetra. Ut finibus congue congue. Integer dui nibh, tristique in mattis sed, tempor eu ligula. Aenean viverra euismod dictum. Etiam ultrices urna ut orci feugiat maximus. Aenean quis arcu tortor. Mauris finibus bibendum fringilla. Nunc vitae ex venenatis, laoreet risus sed, tempor sem.&#60/p&#62</code></pre>
+![text](https://github.com/hi-choi/web3set/blob/master/wikiImg/img10_15text.PNG)
 
 ### **text decoration**
 * text-decoration
 <pre><code>    &#60p style="text-decoration: underline"&#62Hello, World!!&#60/p&#62
     &#60p style="text-decoration: overline"&#62Hello, World!!&#60/p&#62
     &#60p style="text-decoration: line-through"&#62Hello, World!!&#60/p&#62</code></pre>
-![text](https://github.com/hi-choi/web3set/blob/master/wikiImg/img2_14text.PNG)
+![text](https://github.com/hi-choi/web3set/blob/master/wikiImg/img11_14text.PNG)
 
 ### **text shadow**
 * You can apply a shadow effect using the text-shadow property.
