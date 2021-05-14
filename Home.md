@@ -13,22 +13,10 @@ Basic structure of html document <br>
 * Example File : [01helloV2.html](https://github.com/hi-choi/web3set/blob/master/01helloV2.html)
 
 ## 2. Letter tag
-**Title tag** : h1, h2, h3, h4, h5, h6 <br>
-**Paragraph tag** : p, span, pre <br>
-**Line break tag** : br <br>
-**Horizon tag** : hr <br>
 * Please refer to the [link](02letterDocument) for details.
 * Example File : [02글자태그V2.html](https://github.com/hi-choi/web3set/blob/master/02%EA%B8%80%EC%9E%90%ED%83%9C%EA%B7%B8V2.html)
 
 ## 3. Format tag
-**Emphasis** : b, strong<br>
-**oblique** : em, i <br>
-**Highlighting** : mark <br>
-**Strikethrough** : del <br>
-**Added text** : ins <br>
-**Superscript, Subscript** : sub, sup <br>
-**Advanced Formula** : latex <br>
-**Quote** : q, blockquote <br>
 * Please refer to the [link](03서식태그Document) for details.
 * Example File : [03서식태그V2.html](https://github.com/hi-choi/web3set/blob/master/03%EC%84%9C%EC%8B%9D%ED%83%9C%EA%B7%B8V2.html)
 
