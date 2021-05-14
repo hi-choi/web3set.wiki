@@ -13,7 +13,6 @@ position : static | absolute | relative | fixed
 .bg1 {background:skyblue;}
 .bg2 {background:aliceblue;}
 .bg3 {background:blue;}</code></pre>
-![layout](https://github.com/hi-choi/web3set/blob/master/wikiImg/img1_18layout.PNG)
 
 ### **absolute**
 * The element is placed at a location that is separated by a specified value up, down, left, and right from the upper element.
@@ -29,7 +28,6 @@ position : static | absolute | relative | fixed
 .bg4 {background:crimson;}
 .bg5 {background:salmon;}
 .bg6 {background:red; }</code></pre>
-![layout](https://github.com/hi-choi/web3set/blob/master/wikiImg/img2_18layout.PNG)
 
 ### **relative**
 * Place the element at a location that is separated by a specified value up, down, left, and right from the current position.
@@ -41,7 +39,6 @@ position : static | absolute | relative | fixed
 .bg7{background:lightseagreen;}
 .bg8{background:lightgreen;}
 .bg9{background:green;}</code></pre>
-![layout](https://github.com/hi-choi/web3set/blob/master/wikiImg/img3_18layout.PNG)
 
 ### **fixed**
 * Placing the component on the basis of the visible area of the viewport apparatus that web page is shown
@@ -58,7 +55,8 @@ position : static | absolute | relative | fixed
 .bg10{background:purple;}
 .bg11{background:mediumpurple;}
 .bg12{background:indigo;}</code></pre>
-![layout](https://github.com/hi-choi/web3set/blob/master/wikiImg/img4_18layout.PNG)
+
+![layout](https://github.com/hi-choi/web3set/blob/master/wikiImg/img1_18layout.PNG)
 ---------------------------
 Code
 ----
