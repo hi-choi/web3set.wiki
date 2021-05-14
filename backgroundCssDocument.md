@@ -42,6 +42,16 @@ Document
 * It refers to the technique of managing the images used in web pages by combining them into one image file.
 * Whenever an image is requested from a web page, it communicates with the server. If you have a lot of images, frequent requests will slow down image loading and cause excessive server load.
 * On the other hand, if you use sprites, you can reduce server requests to just a few times, and there is an effect of shortening the loading time. Also, it is simpler to manage only a few files than to manage many image files.
+<pre><code>&#60div class="sprite1"&#62&#60/div&#62
+&#60div class="sprite2"&#62&#60/div&#62
+&#60div class="sprite3"&#62&#60/div&#62
+</code></pre>
+<pre><code>.sprite1 {width:96px; height:45px;}
+.sprite2 {width:48px; height:45px;}
+.sprite3 {width:48px; height:45px;
+          background-position: -51px 0}
+</code></pre>
+![background](https://github.com/hi-choi/web3set/blob/master/wikiImg/img7_16background.PNG)
 
 ### **Bullet image**
 * list-style-image : url(path)
@@ -67,7 +77,7 @@ ul li {
 ---------------------------
 Code
 ----
-html : [16background.html](https://github.com/hi-choi/web3set/blob/master/16backgroundV2.html) <br>
+html : [16backgroundV2.html](https://github.com/hi-choi/web3set/blob/master/16backgroundV2.html) <br>
 
 Note
 ----
