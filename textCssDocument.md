@@ -40,18 +40,15 @@ Document
 &#60/head&#62</code></pre>
 ![text](https://github.com/hi-choi/web3set/blob/master/wikiImg/img3_15text.PNG)
 
-### **text style**
+### **Italic**
 * italic : font-style
-* bold : font-weight
-<pre><code></code></pre>
-<pre><code></code></pre>
-![text](https://github.com/hi-choi/web3set/blob/master/wikiImg/img2_15text.PNG)
+<pre><code>&#60p style="font-style: italic"&#62Can you see this sentence?&#60/p&#62</code></pre>
+![text](https://github.com/hi-choi/web3set/blob/master/wikiImg/img4_15text.PNG)
 
-### **text size**
-* 4 attribute : up, right, down, left (clockwise)
-<pre><code></code></pre>
-<pre><code></code></pre>
-![text](https://github.com/hi-choi/web3set/blob/master/wikiImg/img2_15text.PNG)
+### **Bold**
+* bold : font-weight
+<pre><code>&#60p style="font-weight:bold"&#62Can you see this sentence?&#60/p&#62</code></pre>
+![text](https://github.com/hi-choi/web3set/blob/master/wikiImg/img5_15text.PNG)
 
 ### **text spacing**
 * letter spacing
@@ -79,16 +76,19 @@ Document
 ![text](https://github.com/hi-choi/web3set/blob/master/wikiImg/img2_15text.PNG)
 
 ### **text decoration**
-* le
-<pre><code></code></pre>
-<pre><code></code></pre>
-![text](https://github.com/hi-choi/web3set/blob/master/wikiImg/img2_15text.PNG)
+* text-decoration
+<pre><code>    &#60p style="text-decoration: underline"&#62Hello, World!!&#60/p&#62
+    &#60p style="text-decoration: overline"&#62Hello, World!!&#60/p&#62
+    &#60p style="text-decoration: line-through"&#62Hello, World!!&#60/p&#62</code></pre>
+![text](https://github.com/hi-choi/web3set/blob/master/wikiImg/img2_14text.PNG)
 
 ### **text shadow**
-* le
-<pre><code></code></pre>
-<pre><code></code></pre>
-![text](https://github.com/hi-choi/web3set/blob/master/wikiImg/img2_15text.PNG)
+* You can apply a shadow effect using the text-shadow property.
+* text-shadow : left/right    up/down    degree of blur   color
+<pre><code>&#60h3 style="text-shadow: 5px 5px 5px violet"&#62Hello, World!!&#60/h3&#62
+&#60h3 style="color:white; text-shadow: 5px 5px 5px black"&#62Hello, World!!&#60/h3&#62
+&#60h3 style="color:white; text-shadow: 0px 0px 5px black"&#62Hello, World!!&#60/h3&#62</code></pre>
+![text](https://github.com/hi-choi/web3set/blob/master/wikiImg/img12_15text.PNG)
 ---------------------------
 Code
 ----
