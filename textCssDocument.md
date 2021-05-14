@@ -50,30 +50,45 @@ Document
 <pre><code>&#60p style="font-weight:bold"&#62Can you see this sentence?&#60/p&#62</code></pre>
 ![text](https://github.com/hi-choi/web3set/blob/master/wikiImg/img5_15text.PNG)
 
-### **text spacing**
-* letter spacing
-* word spacing
-<pre><code></code></pre>
-<pre><code></code></pre>
-![text](https://github.com/hi-choi/web3set/blob/master/wikiImg/img2_15text.PNG)
+### **text size**
+* font-size
+<pre><code>&#60p style="font-size:16px"&#62Can you see this sentence?&#60/p&#62
+&#60p style="font-size:24px"&#62Can you see this sentence?&#60/p&#62
+&#60p style="font-size:32px"&#62Can you see this sentence?&#60/p&#62</code></pre>
+![text](https://github.com/hi-choi/web3set/blob/master/wikiImg/img6_15text.PNG)
 
-### **Indent**
-* le
-<pre><code></code></pre>
-<pre><code></code></pre>
-![text](https://github.com/hi-choi/web3set/blob/master/wikiImg/img2_15text.PNG)
+### **Spacing**
+* letter spacing
+<pre><code>&#60p style="letter-spacing:10px;"&#62Can you see this sentence?&#60/p&#62
+&#60p style="letter-spacing:20px;"&#62Diablo3 : soul reaper&#60/p&#62
+&#60p style="letter-spacing:-5px;"&#62Can you see this sentence?&#60/p&#62</code></pre>
+![text](https://github.com/hi-choi/web3set/blob/master/wikiImg/img7_15text.PNG)
+* word spacing
+<pre><code>&#60p style="lword-spacing: 10px;"&#62Can you see this sentence?&#60/p&#62
+&#60p style="word-spacing: -5px;"&#62Can you see this sentence?&#60/p&#62
+&#60p style="word-spacing: 10px;"&#62The greatest risk is the risk of riskness living&#60/p&#62
+&#60p style="word-spacing: -1px;"&#62The greatest risk is the risk of riskness living&#60/p&#62</code></pre>
+![text](https://github.com/hi-choi/web3set/blob/master/wikiImg/img8_15text.PNG)
+
+### **indent**
+* text-indent
+<pre><code>&#60p style="text-indent: 10px;"&#62The greatest risk is the risk of riskness living&#60/p&#62</code></pre>
+![text](https://github.com/hi-choi/web3set/blob/master/wikiImg/img13_15text.PNG)
 
 ### **Text alignment**
-* le
-<pre><code></code></pre>
-<pre><code></code></pre>
+* text-align : left, right, center, justify
+* it only works for block elements
+<pre><code>&#60p style="text-align:right;"&#62Can you see this sentence?&#60/p&#62
+&#60p style="text-align:center;"&#62Can you see this sentence?&#60/p&#62
+&#60p style="text-align:left;"&#62Can you see this sentence?&#60/p&#62
+&#60p style="text-align:justify"&#62Morbi facilisis, metus vel faucibus maximus, metus diam porttitor felis, ac mollis sem risus sed felis. Donec mollis eleifend augue eu aliquam. Donec pretium erat ut ipsum gravida, ac viverra dolor pharetra. Ut finibus congue congue. Integer dui nibh, tristique in mattis sed, tempor eu ligula. Aenean viverra euismod dictum. Etiam ultrices urna ut orci feugiat maximus. Aenean quis arcu tortor. Mauris finibus bibendum fringilla. Nunc vitae ex venenatis, laoreet risus sed, tempor sem.&#60/p&#62</code></pre>
 ![text](https://github.com/hi-choi/web3set/blob/master/wikiImg/img2_15text.PNG)
 
-### **Line spacing**
-* le
-<pre><code></code></pre>
-<pre><code></code></pre>
-![text](https://github.com/hi-choi/web3set/blob/master/wikiImg/img2_15text.PNG)
+
+### **line spacing**
+* line-height
+* default : 125%
+<pre><code>&#60p style="line-height:3"&#62Morbi facilisis, metus vel faucibus maximus, metus diam porttitor felis, ac mollis sem risus sed felis. Donec mollis eleifend augue eu aliquam. Donec pretium erat ut ipsum gravida, ac viverra dolor pharetra. Ut finibus congue congue. Integer dui nibh, tristique in mattis sed, tempor eu ligula. Aenean viverra euismod dictum. Etiam ultrices urna ut orci feugiat maximus. Aenean quis arcu tortor. Mauris finibus bibendum fringilla. Nunc vitae ex venenatis, laoreet risus sed, tempor sem.&#60/p&#62</code></pre>
 
 ### **text decoration**
 * text-decoration
