@@ -46,6 +46,7 @@ position : static | absolute | relative | fixed
 ### **fixed**
 * Placing the component on the basis of the visible area of the viewport apparatus that web page is shown
 * That is, all elements are positioned relative to the top left corner of the visible area.
+* The position does not change even if you scroll down
 <pre><code>&#60div class="box bg10 fx1"&#62&#60/div&#62
 &#60div class="box bg11 fx2"&#62&#60/div&#62
 &#60div class="box bg12 fx3"&#62&#60/div&#62</code></pre>
