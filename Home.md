@@ -100,7 +100,7 @@ selector : It means a method of selecting the object to apply the css style.
 
 ## 4. text style
 * Please refer to the [link](textCssDocument) for details.
-* Example File : [13selector.html](https://github.com/hi-choi/web3set/blob/master/15text.html)
+* Example File : [15text.html](https://github.com/hi-choi/web3set/blob/master/15text.html)
 
 ## 5. background style
 * Please refer to the [link](backgroundCssDocument) for details.
