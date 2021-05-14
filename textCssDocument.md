@@ -111,4 +111,6 @@ html : [15text.html](https://github.com/hi-choi/web3set/blob/master/15text.html)
 
 Note
 ----
+The contents of the Paragraph Tag use the contents of the lorem ipsum of the lipsum.com site.
+
 [Previous Document](https://github.com/hi-choi/web3set/wiki)
