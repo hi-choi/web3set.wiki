@@ -30,13 +30,7 @@ Document
 </code></pre>
 ![text](https://github.com/hi-choi/web3set/blob/master/wikiImg/img4_16text.PNG)
 
-<pre><code>&#60ul&#62
-  &#60li&#62one&#60/li&#62
-  &#60li&#62two&#60/li&#62
-  &#60li&#62one&#60/li&#62
-  &#60li&#62one&#60/li&#62
-  &#60li&#62one&#60/li&#62
-&#60/ul&#62</code></pre>
+<pre><code>&#60div class="box box4"&#62&#60/div&#62</code></pre>
 <pre><code>.box {width:300px;height:200px;}
 .box4 {background-image: url(img/castle.png);
        background-repeat:no-repeat;
@@ -44,8 +38,21 @@ Document
 </code></pre>
 ![text](https://github.com/hi-choi/web3set/blob/master/wikiImg/img5_16text.PNG)
 
-### **Background Color**
-* background-color
+### **Image Sprite**
+* It refers to the technique of managing the images used in web pages by combining them into one image file.
+* Whenever an image is requested from a web page, it communicates with the server. If you have a lot of images, frequent requests will slow down image loading and cause excessive server load.
+* On the other hand, if you use sprites, you can reduce server requests to just a few times, and there is an effect of shortening the loading time. Also, it is simpler to manage only a few files than to manage many image files.
+
+### **Bullet image**
+* list-style-image : url(path)
+* background : url(path)
+<pre><code>&#60ul&#62
+  &#60li&#62one&#60/li&#62
+  &#60li&#62two&#60/li&#62
+  &#60li&#62one&#60/li&#62
+  &#60li&#62one&#60/li&#62
+  &#60li&#62one&#60/li&#62
+&#60/ul&#62</code></pre>
 <pre><code>ul {
    list-style-type:none;
    margin:0;
