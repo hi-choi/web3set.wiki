@@ -60,7 +60,7 @@ position : static | absolute | relative | fixed
 ---------------------------
 Code
 ----
-html : [19float.html](https://github.com/hi-choi/web3set/blob/master/19float.html) <br>
+html : [18layout.html](https://github.com/hi-choi/web3set/blob/master/18layout.html) <br>
 
 Note
 ----
