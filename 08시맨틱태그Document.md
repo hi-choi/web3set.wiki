@@ -73,7 +73,7 @@ Document
 &#60div&#62
   &#60aside&#62Left Menu&#60/aisde&#62
   &#60section&#62&#60article&#62Main Area&#60/article&#62&#60/section&#62
-  #60aside id="ad"&#62Advertising area&#60/aside&#62
+  &#60aside id="ad"&#62Advertising area&#60/aside&#62
 &#60/div&#62
 &#60footer&#62Bottom area of the page&#60/footer&#62</code></pre>
 ![semantic tag](https://github.com/hi-choi/web3set/blob/master/wikiImg/img4_08%EC%8B%9C%EB%A7%A8%ED%8B%B1%ED%83%9C%EA%B7%B8.PNG)
