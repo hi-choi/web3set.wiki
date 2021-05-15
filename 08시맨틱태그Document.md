@@ -50,9 +50,9 @@ Document
 <pre><code>&#60div id="header"&#62Top area of the page&#60/div&#62
 &#60div id="nav"&#62Top menu&#60/div&#62
 &#60div id="container"&#62
-&#60div id="aside"&#62Left Menu&#60/div&#62
-&#60div id="article"&#62Main Area&#60/div&#62
-&#60div id="ad"&#62Advertising area&#60/div&#62
+  &#60div id="aside"&#62Left Menu&#60/div&#62
+  &#60div id="article"&#62Main Area&#60/div&#62
+  &#60div id="ad"&#62Advertising area&#60/div&#62
 &#60/div&#62
 &#60div id="footer"&#62Bottom area of the page&#60/div&#62</code></pre>
 ![semantic tag](https://github.com/hi-choi/web3set/blob/master/wikiImg/img4_08%EC%8B%9C%EB%A7%A8%ED%8B%B1%ED%83%9C%EA%B7%B8.PNG)
