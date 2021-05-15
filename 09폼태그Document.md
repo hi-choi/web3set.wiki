@@ -80,7 +80,7 @@ It refers to a special form (application form) that a user fills out to request 
 ![form tag](https://github.com/hi-choi/web3set/blob/master/wikiImg/img4_09%ED%8F%BC%ED%83%9C%EA%B7%B8.PNG)
 
 * textarea
-<pre><code>&#60div&#62&#60textarea name="intro" cols="50" rows="10"&#62&#60/textarea&#62</div></code></pre>
+<pre><code>&#60div&#62자기소개:&#60textarea name="intro" cols="50" rows="10"&#62&#60/textarea&#62</div></code></pre>
 ![form tag](https://github.com/hi-choi/web3set/blob/master/wikiImg/img5_09%ED%8F%BC%ED%83%9C%EA%B7%B8.PNG)
 
 * date
