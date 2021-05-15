@@ -84,7 +84,7 @@ td{width:33%;height;30px;}
 .striped tr:nth-child(even){ background:aliceblue;}
 .hovered tr:hover {background: indianred;}</code></pre>
 
-After specifying the':hover' property, if you move the mouse closer to the table of EX1, you can see that the color changes as shown in the picture below.<br>
+* After specifying the':hover' property, if you move the mouse closer to the table of EX1, you can see that the color changes as shown in the picture below.<br><br>
 ![table](https://github.com/hi-choi/web3set/blob/master/wikiImg/img5_17table.PNG)
 ---------------------------
 Code
