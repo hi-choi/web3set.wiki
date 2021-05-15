@@ -68,8 +68,11 @@ Basic structure of html document <br>
 * Please refer to the [link](07테이블태그Document) for details.
 * Example File : [07테이블태그.html](https://github.com/hi-choi/web3set/blob/master/07%ED%85%8C%EC%9D%B4%EB%B8%94%ED%83%9C%EA%B7%B8.html)
 ## 8. Semantic tags
+* Please refer to the [link](08시맨틱태그Document) for details.
+* Example File : [08시맨틱태그.html](https://github.com/hi-choi/web3set/blob/master/08%EC%8B%9C%EB%A7%A8%ED%8B%B1%ED%83%9C%EA%B7%B8.html)
 ## 9. Form tag, 11.html5form
-
+* Please refer to the [link](08시맨틱태그Document) for details.
+* Example File : [08시맨틱태그.html](https://github.com/hi-choi/web3set/blob/master/08%EC%8B%9C%EB%A7%A8%ED%8B%B1%ED%83%9C%EA%B7%B8.html)
 ***
 # CSS3
 ## 1. How to use CSS
