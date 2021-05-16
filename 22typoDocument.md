@@ -113,7 +113,7 @@ Document
 Code
 ----
 The code was written based on bootstrap 4.6 <br>
-[22typo.html](https://github.com/hi-choi/web3set/blob/master/22typo.html)
+html : [22typo.html](https://github.com/hi-choi/web3set/blob/master/22typo.html)
 
 Note
 ----
