@@ -111,7 +111,7 @@ Document
     &#60tr&#62&#60td&#62Calia&#60/td&#62&#60th&#62 98 &#60/th&#62&#60th&#62 78 &#60/th&#62&#60th&#62 56 &#60/th&#62&#60/tr&#62
   &#60/tbody&#62
 &#60/table&#62</code></pre>
-![table](https://github.com/hi-choi/web3set/blob/master/wikiImg/img7_24table.PNG)
+![table](https://github.com/hi-choi/web3set/blob/master/wikiImg/img7_24table.png)
 
 ### Context class applicable to table
 * table-sucess | table-warning | table-danger
