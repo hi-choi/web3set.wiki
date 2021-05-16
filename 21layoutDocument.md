@@ -101,7 +101,7 @@ Document
 Code
 ----
 The code was written based on bootstrap 4.6 <br>
-[21layoutV2.html](https://github.com/hi-choi/web3set/blob/master/21layoutV2.html)
+html : [21layoutV2.html](https://github.com/hi-choi/web3set/blob/master/21layoutV2.html)
 
 Note
 ----
