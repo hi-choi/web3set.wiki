@@ -154,23 +154,27 @@ for(let i=0; i < names.length; i++) {
 
 ## 9. 
 ***
-# Bootstrap 
-## 1. Bootstrap Layout<br>
+# Bootstrap
+
+## 1. How To use BootStrap
+ * Please refer to the [link](20bootstrapDocument) for details.
+* Example File : [20bootstrap.html](https://github.com/hi-choi/web3set/blob/master/20bootstrap.html)
+## 2. Bootstrap Layout<br>
 * Please refer to the [link](21layoutDocument) for details.
 * Example File : [21layoutV2.html](https://github.com/hi-choi/web3set/blob/master/21layoutV2.html)
-## 2. Bootstrap Typo<br>
+## 3. Bootstrap Typo<br>
 * Please refer to the [link](22typoDocument) for details.
 * Example File : [22typoV2.html](https://github.com/hi-choi/web3set/blob/master/22typoV2.html)
-## 3. Bootstrap Image<br>
+## 4. Bootstrap Image<br>
 * Please refer to the [link](23imageDocument) for details.
 * Example File : [23imageV2.html](https://github.com/hi-choi/web3set/blob/master/23imageV2.html)
-## 4. Bootstrap Table<br>
+## 5. Bootstrap Table<br>
 * Please refer to the [link](24tableDocument) for details.
 * Example File : [24tableV2.html](https://github.com/hi-choi/web3set/blob/master/24tableV2.html)
-## 5. Bootstrap Form<br>
+## 6. Bootstrap Form<br>
 * Please refer to the [link](25formDocument) for details.
 * Example File : [25formV2.html](https://github.com/hi-choi/web3set/blob/master/25formV2.html)
-## 6. Bootstrap Components<br>
+## 7. Bootstrap Components<br>
 * Please refer to the [link](05목록태그Document) for details.
 * Example File : [26compV2.html](https://github.com/hi-choi/web3set/blob/master/26compV2.html)
 
