@@ -175,7 +175,7 @@ for(let i=0; i < names.length; i++) {
 * Please refer to the [link](25formDocument) for details.
 * Example File : [25form.html](https://github.com/hi-choi/web3set/blob/master/25form.html)
 ## 7. Bootstrap Components<br>
-* Please refer to the [link](05목록태그Document) for details.
+* Please refer to the [link](26componentsDocument) for details.
 * Example File : [26comp.html](https://github.com/hi-choi/web3set/blob/master/26comp.html)
 
 ***
