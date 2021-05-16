@@ -5,6 +5,8 @@ Document
 ---
 ### Form
 It refers to a special form (application form) that a user fills out to request some information from the server and get the result.<br>
+
+
 ### Form tag Attribute
   * action : Designates the object to process the data to be transmitted by the client.
   * enctype : type of data sent by the client(How to be encoded)
@@ -22,7 +24,10 @@ It refers to a special form (application form) that a user fills out to request 
       * Ex) show.jsp?userid=abc&passwd=123
 <pre><code>&#60form method="post" name="loginfrm"&#62
 &#60/form&#62
-</code></pre>    
+</code></pre>
+
+
+
 ### Form elements
   * label
     * A tag used to name the form
@@ -109,6 +114,10 @@ It refers to a special form (application form) that a user fills out to request 
 <pre><code>&#60div&#62&#60input type="tel" name="tel" pattern="[0-9]{3}-[0-9]{3,4}-[0-9]{4}"&#62&#60/div&#62</code></pre>
 ![form tag](https://github.com/hi-choi/web3set/blob/master/wikiImg/img9_09%ED%8F%BC%ED%83%9C%EA%B7%B8.PNG)
 
+
+
+***
+
 ### Form Elements
 * placecholder
 <pre><code>&#60div&#62&#60input type="text" name="uid" placeholder="아이디"&#62&#60/div&#62</code></pre>
@@ -133,11 +142,14 @@ It refers to a special form (application form) that a user fills out to request 
 * pattern
 <pre><code>&#60div&#62&#60input type="tel" name="tel" pattern="[0-9]{3}-[0-9]{3,4}-[0-9]{4}"&#62&#60/div&#62</code></pre>
 ![form tag](https://github.com/hi-choi/web3set/blob/master/wikiImg/img12_09%ED%8F%BC%ED%83%9C%EA%B7%B8.PNG)
+
+
 ---------------------------
 Code
 ----
 html : [09폼태그.html](https://github.com/hi-choi/web3set/blob/master/09%ED%8F%BC%ED%83%9C%EA%B7%B8.html) <br>
 html : [11html5form.html](https://github.com/hi-choi/web3set/blob/master/11html5form.html) <br>
+
 Note
 ----
 
