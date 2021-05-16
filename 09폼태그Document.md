@@ -84,18 +84,55 @@ It refers to a special form (application form) that a user fills out to request 
 ![form tag](https://github.com/hi-choi/web3set/blob/master/wikiImg/img5_09%ED%8F%BC%ED%83%9C%EA%B7%B8.PNG)
 
 * date
+<pre><code>&#60div&#62&#60input type="date" name="date"&#62&#60/div&#62</code></pre>
+![form tag](https://github.com/hi-choi/web3set/blob/master/wikiImg/img6_09%ED%8F%BC%ED%83%9C%EA%B7%B8.PNG)
+
 * time
+<pre><code>&#60div&#62&#60input type="time" name="time"&#62&#60/div&#62</code></pre>
+![form tag](https://github.com/hi-choi/web3set/blob/master/wikiImg/img7_09%ED%8F%BC%ED%83%9C%EA%B7%B8.PNG)
+
 * number
+  * If you use the min and max elements together, you can specify the minimum and maximum values of the number that can be entered.
+<pre><code>&#60div&#62&#60input type="number" name="age" min="0" max="100"&#62&#60/div&#62</code></pre>
+![form tag](https://github.com/hi-choi/web3set/blob/master/wikiImg/img8_09%ED%8F%BC%ED%83%9C%EA%B7%B8.PNG)
+
 * email
+<pre><code>&#60div&#62&#60input type="email" name="email"&#62&#60/div&#62</code></pre>
+![form tag](https://github.com/hi-choi/web3set/blob/master/wikiImg/img9_09%ED%8F%BC%ED%83%9C%EA%B7%B8.PNG)
+
 * url
+<pre><code>&#60div&#62&#60input type="url" name="url"&#62&#60/div&#62</code></pre>
+![form tag](https://github.com/hi-choi/web3set/blob/master/wikiImg/img9_09%ED%8F%BC%ED%83%9C%EA%B7%B8.PNG)
+
 * tel
+  * You can use the pattern element together to induce a value to be entered only in a specified format.
+<pre><code>&#60div&#62&#60input type="tel" name="tel" pattern="[0-9]{3}-[0-9]{3,4}-[0-9]{4}"&#62&#60/div&#62</code></pre>
+![form tag](https://github.com/hi-choi/web3set/blob/master/wikiImg/img9_09%ED%8F%BC%ED%83%9C%EA%B7%B8.PNG)
 
-### Input tag's placeholder Attribute
-### Input tag's required Attribute
-### Input tag's readonly Attribute
-### Input tag's min/max Attribute
-### Input tag's pattern Attribute
+### Form Elements
+* placecholder
+<pre><code>&#60div&#62&#60input type="text" name="uid" placeholder="아이디"&#62&#60/div&#62</code></pre>
+![form tag](https://github.com/hi-choi/web3set/blob/master/wikiImg/img11_09%ED%8F%BC%ED%83%9C%EA%B7%B8.PNG)
 
+* required
+<pre><code>&#60div&#62아이디 : &#60input type="text" name="uid" required&#62&#60/div&#62</code></pre>
+![form tag](https://github.com/hi-choi/web3set/blob/master/wikiImg/img10_09%ED%8F%BC%ED%83%9C%EA%B7%B8.PNG)
+
+* disabled
+<pre><code>&#60div&#62&#60input type="text" name="abc" disabled&#62&#60/div&#62</code></pre>
+![form tag](https://github.com/hi-choi/web3set/blob/master/wikiImg/img13_09%ED%8F%BC%ED%83%9C%EA%B7%B8.PNG)
+
+* readonly
+<pre><code>&#60div&#62&#60input type="text" name="xyz" value="Can you see this sentence?" readonly&#62&#60/div&#62</code></pre>
+![form tag](https://github.com/hi-choi/web3set/blob/master/wikiImg/img15_09%ED%8F%BC%ED%83%9C%EA%B7%B8.PNG)
+
+* min/max
+<pre><code>&#60div&#62&#60input type="number" name="age" min="0" max="100"&#62&#60/div&#62</code></pre>
+![form tag](https://github.com/hi-choi/web3set/blob/master/wikiImg/img14_09%ED%8F%BC%ED%83%9C%EA%B7%B8.PNG)
+
+* pattern
+<pre><code>&#60div&#62&#60input type="tel" name="tel" pattern="[0-9]{3}-[0-9]{3,4}-[0-9]{4}"&#62&#60/div&#62</code></pre>
+![form tag](https://github.com/hi-choi/web3set/blob/master/wikiImg/img12_09%ED%8F%BC%ED%83%9C%EA%B7%B8.PNG)
 ---------------------------
 Code
 ----
