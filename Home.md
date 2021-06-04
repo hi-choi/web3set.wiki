@@ -73,6 +73,10 @@ Basic structure of html document <br>
 ## 9. Form tag
 * Please refer to the [link](09폼태그Document) for details.
 * Example File : [09폼태그.html](https://github.com/hi-choi/web3set/blob/master/09%ED%8F%BC%ED%83%9C%EA%B7%B8.html), [11html5form.html](https://github.com/hi-choi/web3set/blob/master/11html5form.html)
+## 10.Form example
+* use only HTML5 <br>
+* [Code](https://github.com/hi-choi/web3set/blob/master/10join.html) <br>
+* [Output screen image](https://github.com/hi-choi/web3set/blob/master/wikiImg/img1_example.PNG)<br>
 
 ***
 # CSS3
@@ -153,6 +157,7 @@ for(let i=0; i < names.length; i++) {
 ## 8. event
 
 ## 9. 
+
 ***
 # Bootstrap
 
@@ -178,24 +183,3 @@ for(let i=0; i < names.length; i++) {
 * Please refer to the [link](26componentsDocument) for details.
 * Example File : [26comp.html](https://github.com/hi-choi/web3set/blob/master/26comp.html)
 
-***
-# Example
-## 1. Create Membership Form<br>
-* use only HTML5 <br>
-* [Code](https://github.com/hi-choi/web3set/blob/master/10join.html) <br>
-* [Output screen image](https://github.com/hi-choi/web3set/blob/master/wikiImg/img1_example.PNG)<br>
-
-## 2. Basic Layout <br>
-use HTML5, CSS3
-layout1 <br>
-[Code](#) <br>
-[Output screen image](#) <br>
-layout2 <br>
-[Code](#) <br>
-[Output screen image](#) <br>
-
-## 3. SemiProject 1
-use HTML5, CSS3, JavaScript
-
-## 4. SemiProject 2
-use Bootstrap, JavaScript
