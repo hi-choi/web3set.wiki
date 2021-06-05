@@ -20,6 +20,8 @@
 6. table style
 7. layout style
 8. float style
+9. Media Query
+10. Grid
 
 ## JavaScript
 1. How to use JavaScript
