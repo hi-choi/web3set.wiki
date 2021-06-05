@@ -1,11 +1,3 @@
-Welcome to the web3set wiki!<br>
-It covers the web front-end languages HTML5, CSS3, and JAVASCRIPT.<br>
-Also, it covers bootstraps.<br>
-* web3set : HTML, CSS, JavaScript
-  * HTML : model management
-  * CSS : view management
-  * JavaScript : control management
-***
 # **HTML5**
 ## 1. HTML document structure
 Basic structure of html document <br>
@@ -114,6 +106,15 @@ selector : It means a method of selecting the object to apply the css style.
 * Please refer to the [link](floatCssDocument) for details.
 * Example File : [19float.html](https://github.com/hi-choi/web3set/blob/master/19float.html)
 
+## 9. Media Query
+<pre><code>@media(conditional statement){ }</code></pre>
+* Please refer to the [link](https://pururing-log.tistory.com/109?category=1165961) for details.
+* Example File : [mediaquery.html](https://github.com/hi-choi/web3set/blob/master/mediaquery.html)
+
+## 10. Grid
+* Please refer to the [link](https://pururing-log.tistory.com/110?category=1165961) for details.
+* Example File : [grid.html](https://github.com/hi-choi/web3set/blob/master/grid.html)
+
 ***
 # JavaScript
 ## 1. How to use JavaScript
@@ -182,4 +183,3 @@ for(let i=0; i < names.length; i++) {
 ## 7. Bootstrap Components<br>
 * Please refer to the [link](26componentsDocument) for details.
 * Example File : [26comp.html](https://github.com/hi-choi/web3set/blob/master/26comp.html)
-
