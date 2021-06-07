@@ -9,7 +9,7 @@
 7. Table tag
 8. Semantic tags
 9. Form tag
-10.Form example
+10. Form example
 
 ## CSS3
 1. How to use CSS
