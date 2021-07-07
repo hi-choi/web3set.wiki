@@ -32,7 +32,10 @@
 6. function
 7. Built-in Object
 8. event
-9. 
+9. DOM
+10. BOM
+11. ajax
+12. jquery
 
 ## Bootstrap
 1. How To use BootStrap
