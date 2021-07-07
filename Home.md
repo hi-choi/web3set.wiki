@@ -152,6 +152,8 @@ for(let i=0; i < names.length; i++) {
 * Example File : [31Array.html](https://github.com/hi-choi/web3set/blob/master/31Array.html)
 
 ## 6. function
+* Please refer to the [link](functionDocument) for details.
+* Example File : [32function.html](https://github.com/hi-choi/web3set/blob/master/32function.html)
 
 ## 7. Built-in Object
 
