@@ -16,7 +16,7 @@ Document
 // 함수 정의
 function gugudan(){
       for (let i=1; i<=9; ++i){
-         document.write('7 x ' +  i + ' = ' + (7*i) + '<br>');
+         document.write('7 x ' +  i + ' = ' + (7*i) + '&#60br&#62');
       }
 }
 
@@ -34,7 +34,7 @@ function gugudan3(){
       let result='';  //출력결과를 저장할 변수 선언
 
       for (let i=1; i<=9; ++i){
-          result += dan +' x ' +  i + ' = ' + (dan*i) + '<br>';
+          result += dan +' x ' +  i + ' = ' + (dan*i) + '&#60br&#62';
       }
 
       return result;  //모아둔 결과를 호출자에게 넘김
@@ -44,15 +44,14 @@ function gugudan3(){
 document.write(gugudan3());</code></pre>
 
 * 매개변수
-<pre><code>
-// 함수 정의
+<pre><code>// 함수 정의
 function compute(x,y) {
       let sum = x+y;
       let sub = x-y;
       let mul = x*y;
       let div = x/y;
 
-      let result = sum + '/' + sub + '/' + mul + '/' + div + '<br>';
+      let result = sum + '/' + sub + '/' + mul + '/' + div + '&#60br&#62';
       document.write(result);
       return result;
 }
@@ -76,6 +75,16 @@ sayHello3('Hello, World, repeat!!');</code></pre>
 <pre><code>(function (msg) {
    document.write(msg+'<br>');
 })('Hello, World, iterate!!');</code></pre>
+
+### **함수제어**
+* setTimeout
+  * 일정시간이 지난후 한번만 실행
+  * `setTimeout(함수명, 시간(ms))`
+* setInterval
+  *  일정시간을 간격으로 반복 실행
+  * `setInterval(함수명, 시간(ms))` 
+<pre><code>
+</code></pre>
 
 ---------------------------
 Code
