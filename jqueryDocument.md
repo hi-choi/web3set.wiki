@@ -77,7 +77,7 @@ $('#ajaxbtn2').click(function(){execajax();});
 ---------------------------
 Code
 ----
-html : [30loop.html](https://github.com/hi-choi/web3set/blob/master/30loop.html) <br>
+html : [38jquery.html](https://github.com/hi-choi/web3set/blob/master/38jquery.html) <br>
 
 Note
 ----
