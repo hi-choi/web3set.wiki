@@ -29,7 +29,7 @@ gugudan();
   * 함수를 호출한 주체에게 결과값을 넘김
 <pre><code>//함수 정의
 function gugudan3(){
-      document.write('<hr>');
+      document.write('&#60hr&#62');
       let dan=prompt('단을 입력하세요(1~9)');
       let result='';  //출력결과를 저장할 변수 선언
 
