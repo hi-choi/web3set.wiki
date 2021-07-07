@@ -82,14 +82,29 @@ sayHello3('Hello, World, repeat!!');</code></pre>
   * `setTimeout(함수명, 시간(ms))`
 * setInterval
   *  일정시간을 간격으로 반복 실행
-  * `setInterval(함수명, 시간(ms))` 
-<pre><code>
-</code></pre>
+  * `setInterval(함수명, 시간(ms))`
+* 1000 = 1초
+<pre><code>function today(){
+   let today = new Date();
+   let result = today.getFullYear() + '년 '
+                + (today.getMonth()+1)+'월 '
+                + today.getDate()+'일<br>';
+
+   result += today.getHours() + '시 '
+                +(today.getMinutes())+'분 ' +
+                today.getSeconds() + '초<br>';
+
+   let t = document.getElementById('today');
+   t.innerHTML = result;
+}
+
+//setTimeout(today,5000); //5초가 지난후 today 1번 실행
+setInterval(today,1000); // 1초 간격으로 today 실행</code></pre>
 
 ---------------------------
 Code
 ----
-html : [38jquery.html](https://github.com/hi-choi/web3set/blob/master/38jquery.html) <br>
+html : [32function.html](https://github.com/hi-choi/web3set/blob/master/32function.html) <br>
 
 Note
 ----
