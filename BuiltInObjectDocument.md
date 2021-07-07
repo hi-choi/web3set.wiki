@@ -86,6 +86,8 @@ document.write(jumin.substr(7,1)+"&#60br&#62");</code></pre>
 document.write(str.split('|')+"&#60br&#62");</code></pre>
 
 ### **정규표현식**
+* test함수 사용
+* 정규 표현식 문자
 <pre><code>// ^(캐럿) : 문자열의 시작을 의미 (^a)
 // $(달러) : 문자열의 끝을 의미(z$)
 
@@ -100,7 +102,61 @@ document.write(str.split('|')+"&#60br&#62");</code></pre>
 // [^] : 선택문자에서 제외 [^xyz]
 // [-] : 문자열 범위 (a-zA-Z0-9)</code></pre>
 
+* 예제1 : 특정 값으로 시작하거나 끝나는지 확인하기
+<pre><code>let fname = 'index.html';
+// index로 시작하는지 확인하기
+let reg1 = /^index/;
+document.write(reg1.test(fname)+"&#60br&#62");
 
+// html로 끝나는지 확인하기
+let reg2 = /html$/;
+document.write(reg2.test(fname)+"&#60br&#62");</code></pre>
+
+* 예제2 : 전화번호 규칙 설정 
+<pre><code>reg1 = /[0-9]{2,3}-[0-9]{4}-[0-9]{4}/;
+
+let data1 = '02-1234-1234';
+let data2 = '032-1234-1234';
+let data3 = '010-1234-1234';
+document.write(reg1.test(data1)+"&#60br&#62");
+document.write(reg1.test(data2)+"&#60br&#62");
+document.write(reg1.test(data3)+"&#60br&#62");</code></pre>
+
+* 예제3 : 주민번호 규칙 설정
+  * 앞자리 : 년[0-9]{2}, 월(0[1-9]|1[0-2]), 일(0[1-9]|12[0-9]|3[01])
+  * 뒷자리 : 첫번째 자리[1-4], 두번째 이후 자리[0-9]{6}
+<pre><code>reg2 = /[0-9]{2}(0[1-9]|1[0-2])(0[1-9]|[12][0-9]|3[01])-[1-4][0-9]{6}/;
+let data4 = '123456-1234567';
+let data5 = '941010-1234567';;
+document.write(reg2.test(data4)+"&#60br&#62");
+document.write(reg2.test(data5)+"&#60br&#62");</code></pre>
+
+* 예제4 : 아이디 규칙 설정
+  * 조건 1 : 알파벳 소문자로 시작
+  * 조건 2 : 대문자, 소문자, 숫자 사용가능
+  * 조건 3 : 총 문자 길이 7~15
+<pre><code>let reg3 = /^[a-z][A-Za-z0-9]{6,14}$/;
+let data6 = 'a1x2y3zbc';
+let data7 = 'abcX98';
+let data8 = '9cba123x';
+
+document.write(reg3.test(data6)+"&#60br&#62");
+document.write(reg3.test(data7)+"&#60br&#62");
+document.write(reg3.test(data8)+"&#60br&#62");</code></pre>
+
+* 예제5 : 비밀번호 규칙 설정
+  * 조건 1 : 알파벳 소문자로 시작
+  * 조건 2 : 대문자, 소문자, 숫자, 특수문자(!@#$-)를 최소 하나 이상 포함할 것
+  * 조건 3 : 총 문자 길이 8~16
+<pre><code>let reg4 = /^[a-z](?=.+[A-Z])(?=.+[0-9])(?=.*[!@#$-])[A-Za-z0-9!@#$-]{7,15}/;
+reg4=/^[a-z][A-Za-z0-9!@#S-]{7,15}$/
+let data9  = '123xyz!Abc';
+let data10  = 'abc0123Xyz!';
+let data11  = 'a!aZ1231';
+
+document.write(reg4.test(data9)+"&#60br&#62");
+document.write(reg4.test(data10)+"&#60br&#62");
+document.write(reg4.test(data11)+"&#60br&#62");</code></pre>
 ---------------------------
 Code
 ----
