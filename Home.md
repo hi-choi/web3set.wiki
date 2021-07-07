@@ -156,6 +156,8 @@ for(let i=0; i < names.length; i++) {
 * Example File : [32function.html](https://github.com/hi-choi/web3set/blob/master/32function.html)
 
 ## 7. Built-in Object
+* Please refer to the [link](BuiltInObjectDocument) for details.
+* Example File : [33globalObject.html](https://github.com/hi-choi/web3set/blob/master/33globalObject.html)
 
 ## 8. event
 
